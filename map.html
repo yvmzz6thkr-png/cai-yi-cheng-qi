@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#e8dfcb" />
+  <title>山河百工图｜材以成器</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="stylesheet" href="map.css" />
+  <link rel="stylesheet" href="paper-texture.css" />
+  <link rel="stylesheet" href="map-guide.css" />
+  <link rel="stylesheet" href="map-viewport.css" />
+  <link rel="stylesheet" href="detail-resize.css?v=1" />
+  <link rel="stylesheet" href="spectrum-cloud.css" />
+  <link rel="stylesheet" href="people-atlas.css" />
+  <link rel="stylesheet" href="atmosphere.css?v=music-4" />
+  <link rel="stylesheet" href="nlvi.css" />
+<link rel="stylesheet" href="camera-hands.css"><link rel="stylesheet" href="site-header.css"><link rel="stylesheet" href="craft-icons.css?v=6">  <link rel="stylesheet" href="atlas-motion.css" />
+  <link rel="stylesheet" href="panel-layout.css?v=1" />
+</head>
+<body>
+  <div class="paper-noise" aria-hidden="true"></div>
+
+  <header class="masthead site-header">
+    <a class="brand" href="index.html" aria-label="返回材以成器首页">
+      <img class="brand-logo" src="logo.svg" alt="" width="40" height="40" />
+      <span>
+        <b>材以成器</b>
+        <small>中国传统材料技艺图谱</small>
+      </span>
+    </a>
+
+    <div class="title-block">
+      <p>一方水土 · 一脉手艺</p>
+      <h1>山河百工图</h1>
+      <span>以地域为经，以材料与技法为纬</span>
+    </div>
+
+    <div class="header-actions">
+      <nav class="atlas-nav" aria-label="站点分区"><a href="icon-study.html">小谱</a><a class="active" href="map.html" aria-current="page">探索</a><a href="create.html">创作</a></nav>
+      <span class="count-mark"><b id="visibleCount">41</b><small>项技艺</small></span>
+      <button class="ink-button" id="resetAll" type="button">归于全图</button>
+    </div>
+  </header>
+
+  <main class="atlas-shell">
+    <nav class="canvas-tools" aria-label="悬浮面板">
+      <button type="button" id="toggleFilters" aria-controls="filterRail" aria-expanded="false">筛选</button>
+      <button type="button" id="toggleComposition" aria-controls="compositionPanel" aria-expanded="true">地区材料谱</button>
+      <button type="button" id="toggleDetail" aria-controls="detailSheet" aria-expanded="false">工艺详情</button>
+      <button type="button" id="toggleTimeline" aria-controls="eraRibbon" aria-expanded="true">时间轴</button>
+      <button type="button" id="toggleCanvas" aria-pressed="false">净览</button>
+      <button type="button" id="resetPanelLayout" title="恢复所有浮动框的位置与详情框大小">恢复布局</button>
+    </nav>
+    <aside class="filter-rail" id="filterRail" aria-label="图谱搜索与筛选" hidden>
+      <div class="rail-panel" id="filterPanel">
+        <button class="panel-dismiss" type="button" data-dismiss-panel="filters" aria-label="收起筛选">收起 ×</button>
+        <div class="rail-heading">
+          <span>筛</span>
+          <div><b>寻材问艺</b><small>以线索检索山河百工</small></div>
+        </div>
+
+        <form class="atlas-search" id="atlasSearch" role="search" autocomplete="off">
+          <label for="searchInput">搜技艺、地域、材料、用途或人物</label>
+          <div class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="例如：青瓷、苏州、竹、茶具" /><button id="clearSearch" type="button" aria-label="清空搜索" hidden>×</button></div>
+          <div class="search-results" id="searchResults" aria-live="polite" hidden></div>
+        </form>
+
+        <section class="filter-group person-filter-group" id="peopleFilterGroup" hidden></section>
+
+        <section class="filter-group">
+          <div class="filter-title"><span>壹</span><b>工艺</b><button class="filter-all" type="button" data-select-all="technique" aria-pressed="true">全选</button></div>
+          <div class="chip-list" id="techniqueFilters"></div>
+        </section>
+
+        <section class="filter-group">
+          <div class="filter-title"><span>贰</span><b>材料</b><button class="filter-all" type="button" data-select-all="material" aria-pressed="true">全选</button></div>
+          <div class="chip-list material-list" id="materialFilters"></div>
+        </section>
+
+        <section class="filter-group">
+          <div class="filter-title"><span>叁</span><b>用途与场景</b><button class="filter-all" type="button" data-select-all="use" aria-pressed="true">全选</button></div>
+          <div class="chip-list" id="useFilters"></div>
+        </section>
+
+        <section class="filter-group layer-group">
+          <div class="filter-title"><span>肆</span><b>关系线</b><small>叠加与隐藏</small></div>
+          <label class="layer-switch"><input type="checkbox" data-layer="material" checked /><i class="swatch mineral"></i><span>同材相系</span></label>
+          <label class="layer-switch"><input type="checkbox" data-layer="technique" checked /><i class="swatch indigo"></i><span>共用技法</span></label>
+          <label class="layer-switch"><input type="checkbox" data-layer="use" checked /><i class="swatch cinnabar"></i><span>相同用途／场景</span></label>
+        </section>
+      </div>
+
+    </aside>
+
+    <section class="map-stage" aria-label="中国传统技艺关系地图">
+      <div class="map-caption">
+        <div class="caption-story"><span id="activeStory">全国 · 百工并观</span><small id="activeHint">显示材料、共用技法与用途场景的代表连接</small></div>
+        <div class="live-metrics" aria-label="当前筛选概况"><span><b id="metricRegions">17</b> 地区</span><span><b id="metricMaterials">12</b> 材料</span><span><b id="metricImages">109</b> 独立图像</span></div>
+        <div class="view-switch" role="group" aria-label="图谱排布方式"><button type="button" class="view-button active" data-view="map" aria-pressed="true">山河地图</button><button type="button" class="view-button" data-view="grid" aria-pressed="false">百工图阵</button><button type="button" class="view-button" data-view="spectrum" aria-pressed="false">材色环</button><button type="button" class="view-button" data-view="people" aria-pressed="false">百工名谱</button></div>
+      </div>
+
+      <div class="map-frame" id="mapFrame">
+        <section class="composition-panel map-control" id="compositionPanel" aria-label="地区与材料关联图">
+          <button class="panel-dismiss" type="button" data-dismiss-panel="composition" aria-label="收起地区材料谱">收起 ×</button>
+          <div class="stats-heading"><span>山河 · 材料谱</span><small id="compositionScope">全国收录</small></div>
+          <p class="composition-intro">每一行是一处地域，色带是它的材料构成。</p>
+          <div class="composition-columns"><span>地区</span><span>材料关联构成</span><span>技艺</span></div>
+          <div id="regionRanking" class="composition-rows"></div>
+          <p class="composition-readout" id="compositionReadout" aria-live="polite">点地区看技艺；点色带看该地的这种材料。</p>
+          <div class="composition-actions"><button type="button" id="expandRegions" aria-expanded="false">展开全部地区 ↓</button><button type="button" id="clearRegion" hidden>恢复全国 ×</button></div>
+          <details class="composition-key"><summary>读图图例与计数方式</summary><div id="compositionLegend"></div><p>每项技艺可关联多种材料；色带宽度按材料关联次数计算。</p></details>
+        </section>
+        <div class="map-selection map-control" id="mapSelection" aria-live="polite">
+          <span class="selection-title">当前显示</span><div id="selectionChips"></div><b id="selectionCount">41 项技艺</b>
+        </div>
+        <div class="map-engraving" aria-hidden="true"><span>山河为经</span><span>百工为纬</span></div>
+        <svg id="atlasMap" viewBox="0 0 1600 930" role="group" aria-labelledby="mapTitle mapDesc">
+          <title id="mapTitle">中国传统材料技艺多层关系图</title>
+          <desc id="mapDesc">以中国省级地图为基底，展示四十一项技艺以及项目之间共享材料、工艺、用途的关系。</desc>
+          <defs>
+            <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+              <feGaussianBlur stdDeviation="8" />
+            </filter>
+            <filter id="nodeGlow" x="-100%" y="-100%" width="300%" height="300%">
+              <feGaussianBlur stdDeviation="3" result="blur" />
+              <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+            <pattern id="mapHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+              <line x1="0" y1="0" x2="0" y2="8" stroke="#5d5c50" stroke-opacity=".055" stroke-width="1" />
+            </pattern>
+          </defs>
+          <g id="mapLayer"></g>
+          <g id="densityLayer"></g>
+          <g id="relationLayer"></g>
+          <g id="projectLayer"></g>
+          <g id="flowerLayer"></g>
+          <g id="annotationLayer"></g>
+        </svg>
+
+        <div class="map-legend" aria-label="图例">
+          <span><i class="legend-dot project"></i>节点色块＝材料类别；等分非用量</span>
+          <span><i class="legend-dot with-photo"></i>有图像参照</span>
+          <span><i class="legend-line material"></i>同材</span>
+          <span><i class="legend-line technique"></i>同技法</span>
+          <span><i class="legend-line use"></i>同用途／场景词</span>
+        </div>
+
+        <div class="zoom-hint" aria-hidden="true">滚轮缩放 · 拖拽观图 · 点击空白处恢复全选</div>
+      </div>
+
+      <section class="gallery-frame" id="galleryFrame" aria-label="百工图像关系可视化" hidden>
+        <div class="gallery-heading"><div><span class="eyebrow">MATERIAL IMAGE ATLAS</span><h2 id="galleryTitle">百工浮游图鉴</h2></div><div class="gallery-status"><p id="galleryCount">109 张独立来源图像</p><button id="galleryLayout" type="button" aria-pressed="false">平铺查看</button><button id="galleryMotion" type="button" aria-pressed="false">锁定视角</button><button id="galleryReset" type="button">复位</button><button id="galleryScatter" type="button">聚拢</button></div></div>
+        <div class="gallery-scene3d" id="galleryScene" tabindex="0" aria-label="三维球形图阵：鼠标靠近使图片避让，悬停放大，拖拽旋转，滚轮缩放，也可切换平铺逐张查看"><div class="gallery-grid" id="galleryGrid"></div><span class="gallery-gesture" id="galleryGesture">鼠标靠近让开 · 悬停放大 · 拖拽转球 · 滚轮缩放</span></div>
+        <div class="spectrum-scene" id="spectrumScene" hidden>
+          <div class="color-cloud" id="spectrumCloud" aria-label="作品采样色图谱，沿圆周按色相排列，向外饱和度增加"></div>
+          <aside class="color-preview" id="spectrumPreview" aria-label="颜色对应的作品">
+            <p class="color-preview-kicker">由一色 · 见一器</p>
+            <div class="color-preview-empty" id="colorPreviewEmpty"><span>色</span><h3>把鼠标停在一抹颜色上</h3><p>看它来自哪一件作品。<br />手机轻触小图即可查看。</p></div>
+            <div id="colorPreviewContent" hidden>
+              <figure><img id="colorPreviewImage" alt="" /><figcaption id="colorPreviewBadge"></figcaption></figure>
+              <div class="color-preview-swatch"><i id="colorPreviewSwatch"></i><div><b id="colorPreviewHex"></b><span id="colorPreviewName"></span></div><button id="releaseColor" type="button" hidden>取消固定 ×</button></div>
+              <h3 id="colorPreviewTitle"></h3><p id="colorPreviewCraft"></p><p id="colorPreviewRelation"></p>
+              <div class="color-preview-palette" id="colorPreviewPalette" aria-label="这张图片的其他采样色"></div>
+              <button class="color-preview-open" id="openColorProject" type="button">细读技艺与工序 ↗</button>
+              <a id="colorPreviewSource" target="_blank" rel="noreferrer"></a>
+            </div>
+            <p class="color-preview-note">色值取自来源图片，可能包含背景色；同一作品可有多个采样点，不代表实物测色。</p>
+          </aside>
+        </div>
+        <p class="gallery-method" id="galleryMethod">一个卡片对应一张独立来源图像；不使用同图裁切扩充数量，作者、授权与关系类型均可回查。</p>
+      </section>
+
+      <section class="people-frame" id="peopleFrame" aria-label="百工名谱可视化" hidden></section>
+
+      <div class="era-ribbon" id="eraRibbon" aria-label="技艺时间推进">
+        <button class="timeline-play" id="timelinePlay" type="button" aria-label="播放时间轴"><span>▶</span><small>推进</small></button>
+        <div class="era-label"><span>时代</span><small>历时累积</small></div>
+        <div class="era-slider-wrap"><div class="era-slider-head"><span id="timelineNarrative">拖动或播放，观察技艺在山河中的累积出现</span><output id="eraCurrent" for="eraSlider">全时期</output></div><div class="timeline-bars" id="timelineBars" aria-hidden="true"></div><input id="eraSlider" type="range" min="0" max="10" step="1" value="0" aria-label="时代筛选：全时期" /><div class="era-ticks" id="eraTicks"></div></div>
+      </div>
+    </section>
+
+    <aside class="detail-sheet" id="detailSheet" aria-label="工艺详情" aria-live="polite" hidden>
+      <div class="detail-scroll" id="detailScroll">
+      <button class="panel-dismiss" type="button" data-dismiss-panel="detail" aria-label="收起工艺详情">收起 ×</button>
+      <div class="detail-rail-heading"><span>读</span><div><b>细读一艺</b><small>从材料看见成器之路</small></div></div>
+        <button class="sheet-close" id="closeDetail" type="button" aria-label="清除当前选中">收起此艺</button>
+        <div class="sheet-empty" id="sheetEmpty">
+          <span class="empty-mark">艺</span>
+          <b>从一处手艺<br />读见多重关系</b>
+          <p>点选地图上的材色节点，阅读材料、技法、图像参照与工序。</p>
+        </div>
+        <div class="region-content" id="regionContent" hidden>
+          <p class="sheet-kicker" id="regionKicker">地区访问</p>
+          <button class="region-back" id="regionBack" type="button">← 返回全国地区</button>
+          <h2 id="regionName"></h2>
+          <p class="region-lead" id="regionLead"></p>
+          <div class="region-materials" id="regionMaterials"></div>
+          <h3>从地区继续访问</h3>
+          <div class="region-projects" id="regionProjects"></div>
+        </div>
+        <div class="person-content" id="personContent" hidden></div>
+        <div class="sheet-content" id="sheetContent" hidden>
+          <p class="sheet-kicker" id="detailPlace"></p>
+          <h2 id="detailName"></h2>
+          <div class="detail-tags" id="detailTags"></div>
+          <section class="relation-focus" id="relationFocus" aria-labelledby="relationTitle" hidden>
+            <button class="relation-back" id="relationBack" type="button">← 返回技艺概览</button>
+            <p class="sheet-kicker" id="relationKind"></p>
+            <h3 id="relationTitle"></h3>
+            <p id="relationLead"></p>
+            <a class="symbol-guide-link" id="relationSymbolGuide" href="icon-study.html">在百工小谱中认识这个符号 ↗</a>
+            <dl class="relation-facts" id="relationFacts"></dl>
+            <ol class="process-list" id="relationProcess"></ol>
+            <p class="relation-summary" id="relationSummary"></p>
+            <div class="relation-projects" id="relationProjects"></div>
+            <a class="source-link" id="relationSource" target="_blank" rel="noreferrer">查阅当前技艺项目来源 ↗</a>
+          </section>
+          <p class="photo-status" id="photoStatus"></p>
+          <figure class="work-figure" id="workFigure" hidden>
+            <img id="workImage" alt="" loading="lazy" />
+            <figcaption><em id="workBadge"></em><b id="workTitle"></b><span id="workRelation"></span><a id="workCredit" target="_blank" rel="noreferrer"></a></figcaption>
+          </figure>
+          <section class="related-works" id="relatedWorksSection" hidden>
+            <h3>关联作品与图像 <small>项目关联图与同材同工艺类参照，关系见图注</small></h3>
+            <div class="related-work-grid" id="relatedWorks"></div>
+          </section>
+          <section class="detail-intro">
+            <h3>技艺与地域</h3>
+            <p id="detailIntro"></p>
+            <p id="detailContext"></p>
+          </section>
+          <section>
+            <h3>材料到器物</h3>
+            <p class="detail-flow" id="detailFlow"></p>
+            <div class="relation-links" id="relationLinks" aria-label="点击细读材料、技法与用途"></div>
+          </section>
+          <section id="colorSection">
+            <h3>视觉色谱 <small>策展参考色，非实物测色</small></h3>
+            <div class="color-list" id="colorList"></div>
+          </section>
+          <section>
+            <h3>工序一览</h3>
+            <ol class="process-list" id="processList"></ol>
+          </section>
+          <section id="factSection">
+            <h3>可量化事实</h3>
+            <div class="fact-grid" id="factGrid"></div>
+          </section>
+          <a class="source-link" id="sourceLink" target="_blank" rel="noreferrer">查阅项目资料</a>
+          <nav class="visit-loop" aria-label="继续访问"><button id="visitRegion" type="button">同地域下一项</button><button id="visitMaterial" type="button">同材料下一项</button><button id="visitAll" type="button">回到地区占比</button></nav>
+        </div>
+      </div>
+      <footer class="detail-size-tools">
+        <button class="detail-resize-grip" id="detailResize" type="button" aria-label="调整详情框大小，方向键可微调" title="拖动调整宽高；方向键微调，Shift 加快">↙</button>
+        <span>拖动左下角调整大小</span>
+        <button class="detail-size-reset" id="detailSizeReset" type="button" title="恢复默认大小和原始位置">恢复大小</button>
+      </footer>
+    </aside>
+
+  </main>
+
+  <div class="tooltip" id="tooltip" role="status" hidden></div>
+  <div class="loading-veil" id="loadingVeil"><span class="loading-seal">山河</span><p>铺展百工舆图…</p></div>
+
+  <script src="vendor/gsap/gsap.min.js"></script>
+<script src="atlas-motion.js"></script>
+<script src="data.js"></script>
+  <script src="icons/catalog.js?v=4"></script>
+  <script src="icons/render.js?v=4"></script>
+  <script src="icons/semantics.js?v=5"></script>
+  <script src="spectrum-cloud.js"></script>
+  <script src="people-data.js"></script>
+  <script src="people-network.js"></script>
+  <script src="people-atlas.js"></script>
+  <script src="nlvi-core.js"></script>
+  <script src="detail-resize.js?v=1"></script>
+  <script src="map.js?v=8"></script>
+  <script src="nlvi.js"></script>
+  <script src="nlvi-speech.js"></script>
+  <script src="panel-layout.js?v=2"></script>
+  <script src="atmosphere.js?v=music-4"></script>
+<script src="hand-gestures.js"></script><script src="camera-hands.js"></script></body>
+</html>

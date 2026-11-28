@@ -1,0 +1,27 @@
+.panel-drag-handle { cursor: grab; touch-action: none; user-select: none; }
+.panel-drag-handle::after { content: ' ⠿'; font: 16px/1 sans-serif; color: #957c59; }
+.panel-drag-handle:focus-visible { outline: 2px solid #9d4937; outline-offset: 3px; }
+.panel-drag-handle.is-dragging { cursor: grabbing; }
+.floating-panel[data-panel-moved] {
+  position: fixed !important;
+  left: var(--floating-x) !important;
+  top: var(--floating-y) !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: var(--floating-width) !important;
+  max-width: calc(100vw - 16px) !important;
+  max-height: calc(100dvh - var(--floating-y) - 8px) !important;
+  transform: none !important;
+}
+#detailSheet[data-panel-moved] {
+  --detail-panel-top: var(--floating-y);
+  width: var(--detail-width, var(--floating-width)) !important;
+}
+#filterRail[data-panel-moved] { height: var(--floating-height); }
+.floating-panel.panel-front { z-index: 48; }
+.era-label.panel-drag-handle::after { font-size: 12px; }
+.canvas-tools { flex-wrap: wrap; max-width: calc(100% - 32px); }
+@media (max-width: 700px) {
+  .panel-drag-handle { min-height: 36px; }
+  .canvas-tools { max-width: calc(100% - 16px); }
+}

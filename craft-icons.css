@@ -1,0 +1,12 @@
+/* Reuse the existing material and category colors without changing their meaning. */
+.filter-chip>.craft-icon{width:24px;height:24px;flex:0 0 24px;overflow:visible;pointer-events:none}
+.filter-chip>span{min-width:0}
+.filter-chip small{flex:0 0 auto}
+.flower-icon{pointer-events:none;overflow:visible}
+.flower-retiring{pointer-events:none}
+.flower-node .flower-petal{transition:fill .2s ease,stroke-width .2s ease}
+@media(prefers-reduced-motion:no-preference){.project-node{transition:opacity .28s ease}.relation-edge{transition:opacity .28s ease,stroke-width .28s ease}.filter-chip{transition:background .2s ease,border-color .2s ease,box-shadow .2s ease}}
+.symbol-guide-link{display:inline-block;margin:0 0 13px;color:var(--indigo);font:11px/1.6 var(--serif);border-bottom:1px solid #31596b55}
+.filter-chip.active{border-color:var(--material-color);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--material-color),transparent 60%)}
+.filter-chip:focus-visible{outline:2px solid var(--material-color);outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){.filter-chip>.craft-icon{transition:transform .18s ease}.filter-chip:hover>.craft-icon{transform:translateY(-1px)}}

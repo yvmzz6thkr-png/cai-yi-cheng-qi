@@ -1,0 +1,50 @@
+.workshop { grid-template-columns: 270px minmax(0,1fr) 260px; }
+.craft-controls, .craft-result { max-height: calc(100dvh - 84px); overflow: auto; scrollbar-width: thin; }
+.craft-controls { padding: 22px 17px; }
+.craft-controls h1 { font-size: 24px; }
+.craft-tabs { grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 18px; max-height: 245px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #ad9970 transparent; padding: 2px; }
+.category-nav-heading { font: 10px var(--serif); color: #8e6541; margin: 0 0 8px; }
+.craft-tabs button { grid-template-columns: 17px minmax(0,1fr); gap: 2px; padding: 8px 6px; }
+.craft-tabs b { font-size: 12px; white-space: nowrap; }
+.craft-tabs small { grid-column: 2; font-size: 9px; }
+.project-lens { border-top: 1px solid #b9ad8c; padding: 14px 0; }
+.project-lens > label { display: block; font: 11px var(--serif); color: #8e6541; margin-bottom: 8px; }
+#craftProject { width: 100%; padding: 8px; background: #f7efda; color: #43523c; border: 1px solid #b9ad8c; font: 11px var(--serif); }
+#techniqueTags { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 10px; }
+#techniqueTags span { border: 1px solid #bfb699; padding: 3px 5px; font: 9px var(--serif); color: #6e7257; }
+#sourceProcess { margin: 10px 0 0; padding-left: 17px; color: #7e7c60; font: 10px/1.9 var(--serif); max-height: 125px; overflow-y: auto; scrollbar-width: thin; }
+.gesture-readout { display: flex; align-items: center; gap: 9px; padding: 5px 25px 10px; font: 9px var(--serif); color: #807357; }
+.gesture-readout meter { width: 100px; height: 9px; }
+.gesture-readout output { margin-left: auto; color: #9d4937; }
+.lab-colors { display: flex; gap: 8px; flex-wrap: wrap; }
+.lab-colors button { width: 24px; height: 24px; border-radius: 50%; border: 3px solid #f3e9cd; outline: 1px solid #bca97b; background: var(--color); }
+.lab-colors button[aria-pressed=true] { outline: 2px solid #9d4937; }
+.lab-subtool { padding: 8px 10px; border: 1px solid #aa9972; background: #ece2c6; color: #6f5f42; font: 11px var(--serif); }
+.tool-stage [data-piece], .tool-stage [data-furnace] { cursor: grab; }
+.tool-stage [data-cell] { cursor: crosshair; }
+.tool-stage { cursor: crosshair; }
+.tool-stage.hammer-hit > svg { animation: hammer-impact .25s ease-out; }
+.process-actions button { transition: background .2s; }
+@keyframes hammer-impact { 20% { transform: translateY(3px); } 65% { transform: translateY(-1px); } }
+@media(min-width:801px) { .workshop { height: calc(100dvh - 84px); min-height: 650px; } .workbench { min-height: 0; } .tool-stage { min-height: 310px; } .tool-stage > svg { max-height: 52dvh; } }
+@media(max-width:1200px) and (min-width:801px) { .workshop { grid-template-columns: 220px minmax(0,1fr) 210px; } .craft-controls,.craft-result { padding-left: 13px; padding-right: 13px; }.craft-tabs b { font-size: 11px; }.gesture-readout { flex-wrap: wrap; } }
+@media(max-width:800px) {
+  .workshop { display: flex; flex-direction: column; }
+  .craft-controls,.craft-result { max-height: none; overflow: visible; }
+  .craft-controls { padding: 18px; }
+  .craft-tabs { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; max-height: 155px; }
+  .craft-tabs button { padding: 7px; }
+  .craft-tabs b { font-size: 12px; }
+  .project-lens { padding-bottom: 10px; }
+  #sourceProcess { display: flex; gap: 14px; overflow-x: auto; white-space: nowrap; list-style-position: inside; padding-left: 0; }
+  #craftSettings { grid-template-columns: 1fr 1fr; }
+  .tool-guide { margin-top: 10px; padding-top: 10px; }
+  .tool-guide p { margin-top: 4px; }
+  .tool-stage { min-height: 300px; }
+  .tool-stage > svg { max-height: 460px; }
+  .gesture-readout { padding: 5px 16px 10px; gap: 5px; font-size: 8px; }
+  .gesture-readout meter { width: 60px; }
+  .process-actions button { min-height: 58px; }
+  .workshop ~ .ambience-toggle { bottom: 14px; right: 14px; }
+}
+@media(prefers-reduced-motion:reduce) { .tool-stage.hammer-hit > svg { animation: none; } }

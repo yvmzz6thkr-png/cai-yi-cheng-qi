@@ -1,0 +1,167 @@
+{
+  "bamboo-rib.webp": {
+    "size": [
+      1200,
+      331
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 118852
+  },
+  "bowl-clay.webp": {
+    "size": [
+      1200,
+      800
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 188738
+  },
+  "bowl-fired.webp": {
+    "size": [
+      1200,
+      800
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 115938
+  },
+  "bowl-wet-upright.webp": {
+    "size": [
+      1200,
+      800
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 117632
+  },
+  "bowl-wet.webp": {
+    "size": [
+      1200,
+      800
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 161756
+  },
+  "dipping-tongs.webp": {
+    "size": [
+      1200,
+      309
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 87106
+  },
+  "glaze-basin.webp": {
+    "size": [
+      1200,
+      489
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 173822
+  },
+  "loop-trimmer.webp": {
+    "size": [
+      1200,
+      159
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 59486
+  },
+  "paper-grain.webp": {
+    "size": [
+      900,
+      900
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "bytes": 81754
+  },
+  "pottery-wheel.webp": {
+    "size": [
+      1200,
+      480
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 172916
+  },
+  "project-p023.webp": {
+    "size": [
+      1200,
+      534
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 224450
+  },
+  "project-p025.webp": {
+    "size": [
+      446,
+      900
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 71670
+  },
+  "project-p027.webp": {
+    "size": [
+      1200,
+      790
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 241786
+  },
+  "saggar.webp": {
+    "size": [
+      1200,
+      699
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 336722
+  },
+  "scroll-roll.png": {
+    "size": [
+      217,
+      1594
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "bytes": 604897
+  }
+}

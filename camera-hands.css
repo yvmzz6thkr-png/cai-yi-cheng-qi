@@ -1,0 +1,38 @@
+.camera-hands-toggle { padding:7px 10px; border:1px solid #9c8b66; background:#f3ebd5; color:#6e593f; cursor:pointer; font:11px 'Songti SC','SimSun',serif; white-space:nowrap; justify-self:end; }
+.camera-hands-toggle[aria-pressed=true] { background:#435748; color:#f8efd9; }
+.camera-hands-toggle[aria-busy=true] { opacity:.65; }
+.camera-hands-panel { position:fixed; z-index:70; right:16px; bottom:108px; width:260px; padding:12px; background:#f0e7cf url('paper-fibers.svg'); color:#44523f; border:1px solid #a7956b; box-shadow:0 8px 30px #283e3738; font-family:'Songti SC','SimSun',serif; max-height:calc(100dvh - 160px); overflow:auto; }
+.camera-hands-panel[hidden],.hand-cursor[hidden] { display:none!important; }
+.camera-hands-heading { display:flex; gap:8px; align-items:center; margin-bottom:10px; }
+.camera-hands-heading b { margin-right:auto; font-size:14px; font-weight:normal; letter-spacing:.15em; }
+.camera-hands-heading button { font:10px 'SimSun',serif; padding:3px; border:0; color:#8f5136; background:transparent; cursor:pointer; }
+.hands-camera { position:relative; aspect-ratio:4/3; background:#3d443c; overflow:hidden; }
+.hands-camera video,.hands-camera canvas { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; transform:scaleX(-1); }
+#handsStatus { font:11px/1.7 'SimSun',serif; padding:8px 0; margin:0; min-height:48px; border-bottom:1px solid #b7aa87; }
+.hands-instructions { padding-top:10px; }
+.hands-instructions b { font-size:11px; font-weight:normal; color:#9d4937; }
+.hands-instructions p { font:10px/1.9 'SimSun',serif; margin:7px 0 0; }
+.hands-local-note { font:9px/1.6 'SimSun',serif; color:#82775b; border-top:1px solid #c2b697; padding-top:9px; margin:10px 0 0; }
+#handsExternal { display:block; font-size:11px; color:#9d4937; margin-top:10px; }
+#handsExternal[hidden] { display:none; }
+.camera-hands-panel.compact { width:195px; }
+.camera-hands-panel.compact .hands-camera { height:100px; }
+.camera-hands-panel.compact .hands-instructions,.camera-hands-panel.compact .hands-local-note { display:none; }
+.hand-cursor { position:fixed; z-index:1000; pointer-events:none; width:30px; height:30px; border:2px solid #a14b38; border-radius:50%; transform:translate(-50%,-50%); background:#f4e8c430; box-shadow:0 0 0 4px #f5e8c455; }
+.hand-cursor i { display:block; position:absolute; width:6px; height:6px; border-radius:50%; background:#a14b38; left:10px; top:10px; }
+.hand-cursor span { position:absolute; top:35px; left:50%; transform:translateX(-50%); padding:4px 7px; white-space:nowrap; background:#f4ecd6e8; color:#7d4e36; font:10px 'SimSun',serif; border:1px solid #b39b6e; }
+.hand-cursor.pressed { background:#a14b3877; border-color:#7a3e2a; }
+.hand-cursor.pressed i { background:#fff1cf; }
+.camera-hands-active #galleryScene { cursor:default; }
+.color-cloud { transform:scale(var(--hand-cloud-scale,1)); transform-origin:center; }
+@media(max-width:1100px) { .masthead .header-actions { gap:6px; } }
+@media(max-width:700px) {
+ .hands-desktop { display:none; }
+ .camera-hands-toggle { padding:6px; font-size:10px; }
+ .camera-hands-panel { width:210px; right:8px; bottom:92px; max-height:calc(100dvh - 170px); padding:10px; }
+ .camera-hands-panel.compact { width:170px; }
+ .masthead .header-actions { gap:3px; }
+ .workshop-header { gap:6px; grid-template-columns:minmax(0,1fr) auto auto; padding-left:10px; padding-right:10px; }
+ .workshop-header .brand { gap:5px; }.workshop-header .brand b { font-size:14px; }.workshop-header .brand small { display:none; }
+ .workshop-header nav a { font-size:10px; padding:5px 6px; }
+}

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "M01",
+    "name": "蚕丝",
+    "group": "material",
+    "color": "#e3b04b",
+    "clue": "线轴与两道绕丝留白",
+    "secondary": "#bd9544",
+    "accent": "#9b7d3d",
+    "colorSource": "data.js:materials.M01.color"
+  },
+  {
+    "id": "M02",
+    "name": "棉",
+    "group": "material",
+    "color": "#d97745",
+    "clue": "三瓣棉桃与托叶",
+    "secondary": "#b5683f",
+    "accent": "#955a3a",
+    "colorSource": "data.js:materials.M02.color"
+  },
+  {
+    "id": "M03",
+    "name": "麻",
+    "group": "material",
+    "color": "#a6a15c",
+    "clue": "三束麻纤维与束带",
+    "secondary": "#8c8951",
+    "accent": "#757448",
+    "colorSource": "data.js:materials.M03.color"
+  },
+  {
+    "id": "M04",
+    "name": "竹",
+    "group": "material",
+    "color": "#6ca18f",
+    "clue": "竹节断面与一片竹叶",
+    "secondary": "#5e897a",
+    "accent": "#517467",
+    "colorSource": "data.js:materials.M04.color"
+  },
+  {
+    "id": "M05",
+    "name": "木",
+    "group": "material",
+    "color": "#4e806f",
+    "clue": "木材截面与概括年轮",
+    "secondary": "#466f61",
+    "accent": "#3f5f54",
+    "colorSource": "data.js:materials.M05.color"
+  },
+  {
+    "id": "M06",
+    "name": "纸",
+    "group": "material",
+    "color": "#d6c8a0",
+    "clue": "叠纸与一个折角",
+    "secondary": "#b3a888",
+    "accent": "#938c72",
+    "colorSource": "data.js:materials.M06.color"
+  },
+  {
+    "id": "M07",
+    "name": "陶土／瓷土",
+    "group": "material",
+    "color": "#9d7b55",
+    "clue": "泥团与指压凹痕",
+    "secondary": "#856b4c",
+    "accent": "#705c44",
+    "colorSource": "data.js:materials.M07.color"
+  },
+  {
+    "id": "M08",
+    "name": "石／玉",
+    "group": "material",
+    "color": "#86a9b4",
+    "clue": "玉璧的圆孔与缺口",
+    "secondary": "#739098",
+    "accent": "#62797e",
+    "colorSource": "data.js:materials.M08.color"
+  },
+  {
+    "id": "M09",
+    "name": "金属",
+    "group": "material",
+    "color": "#9ca8b8",
+    "clue": "金属锭的上下两个色面",
+    "secondary": "#848f9b",
+    "accent": "#6f7881",
+    "colorSource": "data.js:materials.M09.color"
+  },
+  {
+    "id": "M10",
+    "name": "天然大漆",
+    "group": "material",
+    "color": "#b7433e",
+    "clue": "树干割口与漆滴",
+    "secondary": "#9a3e39",
+    "accent": "#803a35",
+    "colorSource": "data.js:materials.M10.color"
+  },
+  {
+    "id": "M11",
+    "name": "珐琅釉料",
+    "group": "material",
+    "color": "#4b8f98",
+    "clue": "错落的三块釉料",
+    "secondary": "#447b81",
+    "accent": "#3d696d",
+    "colorSource": "data.js:materials.M11.color"
+  },
+  {
+    "id": "M12",
+    "name": "天然染料",
+    "group": "material",
+    "color": "#8b5572",
+    "clue": "叶片与染液碗",
+    "secondary": "#774c63",
+    "accent": "#654556",
+    "colorSource": "data.js:materials.M12.color"
+  },
+  {
+    "id": "U01",
+    "name": "衣被服饰",
+    "group": "use",
+    "color": "#a56455",
+    "clue": "交领衣与衣襟留白",
+    "secondary": "#8c584c",
+    "accent": "#754e44",
+    "colorSource": "map.css:.use-filter"
+  },
+  {
+    "id": "U02",
+    "name": "器皿日用",
+    "group": "use",
+    "color": "#a56455",
+    "clue": "茶壶的壶身与把手",
+    "secondary": "#8c584c",
+    "accent": "#754e44",
+    "colorSource": "map.css:.use-filter"
+  },
+  {
+    "id": "U03",
+    "name": "书画典籍",
+    "group": "use",
+    "color": "#a56455",
+    "clue": "线装书的书脊与订线",
+    "secondary": "#8c584c",
+    "accent": "#754e44",
+    "colorSource": "map.css:.use-filter"
+  },
+  {
+    "id": "U04",
+    "name": "建筑家居",
+    "group": "use",
+    "color": "#a56455",
+    "clue": "屋檐与中式门洞",
+    "secondary": "#8c584c",
+    "accent": "#754e44",
+    "colorSource": "map.css:.use-filter"
+  },
+  {
+    "id": "U05",
+    "name": "礼仪宗教",
+    "group": "use",
+    "color": "#a56455",
+    "clue": "香炉与一缕烟",
+    "secondary": "#8c584c",
+    "accent": "#754e44",
+    "colorSource": "map.css:.use-filter"
+  },
+  {
+    "id": "U06",
+    "name": "陈设赏玩",
+    "group": "use",
+    "color": "#a56455",
+    "clue": "陈设瓶与一枝叶",
+    "secondary": "#8c584c",
+    "accent": "#754e44",
+    "colorSource": "map.css:.use-filter"
+  },
+  {
+    "id": "U07",
+    "name": "流通与其他",
+    "group": "use",
+    "color": "#a56455",
+    "clue": "方孔钱与流向",
+    "secondary": "#8c584c",
+    "accent": "#754e44",
+    "colorSource": "map.css:.use-filter"
+  },
+  {
+    "id": "T01",
+    "name": "纺织",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "经线与穿行的梭",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T02",
+    "name": "纺织染整",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "浸入染槽的织物",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T03",
+    "name": "染整",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "布幅与染液滴",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T04",
+    "name": "编织",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "竹篮与交织留白",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T05",
+    "name": "造纸",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "抄纸帘与水面",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T06",
+    "name": "印刷",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "木版与刷墨工具",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T07",
+    "name": "纸艺",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "剪纸与剪刀",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T08",
+    "name": "雕刻",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "刻刀与坯料缺口",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T09",
+    "name": "木作",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "互相咬合的榫卯",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T10",
+    "name": "营造",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "层层承托的斗拱",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T11",
+    "name": "陶瓷",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "器坯与陶轮",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T12",
+    "name": "金属珐琅",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "掐丝分格与一滴釉",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T13",
+    "name": "金工",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "金属片与錾刻工具",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T14",
+    "name": "锻造",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "铁砧与锤击",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  },
+  {
+    "id": "T15",
+    "name": "髹漆",
+    "group": "technique",
+    "color": "#55778a",
+    "clue": "漆刷与宽幅刷痕",
+    "secondary": "#4c6876",
+    "accent": "#435a64",
+    "colorSource": "map.css:.technique-filter"
+  }
+]

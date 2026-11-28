@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>材以成器</title>
+  <script>
+    if (Date.now() < Date.parse("2027-11-29T00:00:00+08:00")) {
+      location.replace(new URL("../", location.href));
+    } else {
+      document.documentElement.classList.add("expired");
+    }
+  </script>
+  <style>
+    body { margin: 12vh auto; padding: 0 1.5rem; max-width: 26rem; color: #222; background: #faf7ef; font: 1rem/1.6 system-ui, sans-serif; }
+    h1 { font-size: 1.6rem; }
+    #expired { display: none; }
+    .expired #expired { display: block; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>材以成器</h1>
+    <p id="expired">二维码的访问期限已结束。</p>
+    <noscript><p>请使用支持 JavaScript 的浏览器打开。</p></noscript>
+  </main>
+</body>
+</html>

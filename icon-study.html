@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e8dfcb">
+  <meta name="description" content="百工小谱：认识图谱中的34枚符号，了解12类传统材料的来源、特性与成器之路，继续探索相关技艺。">
+  <title>百工小谱｜材以成器</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="stylesheet" href="icon-study.css?v=5">
+  <script src="vendor/gsap/gsap.min.js"></script>
+<script src="atlas-motion.js"></script>
+<script src="data.js" defer></script><script src="icons/catalog.js?v=4" defer></script><script src="icons/render.js?v=4" defer></script><script src="icons/semantics.js?v=5" defer></script><script src="icon-study.js?v=5" defer></script>
+  <link rel="stylesheet" href="atlas-motion.css" />
+<link rel="stylesheet" href="atmosphere.css?v=music-4"></head>
+<body>
+  <a class="skip-link" href="#catalogue">跳到小谱</a>
+  <header class="lexicon-header"><a class="brand" href="index.html"><img src="logo.svg" width="36" height="36" alt=""><span><b>材以成器</b><small>中国传统材料技艺图谱</small></span></a><nav aria-label="站点分区"><a href="icon-study.html" aria-current="page">小谱</a><a href="map.html">探索</a><a href="create.html">创作</a></nav></header>
+  <main>
+    <section class="lexicon-intro" aria-labelledby="pageTitle"><div><p class="eyebrow">循材之色 · 识百工之形</p><h1 id="pageTitle">百工小谱</h1><p class="intro-lead">先识一材，再懂一艺。</p><p class="intro-text">从一枚符号读起，认识材料的来处、性情与去向。<br>点击图标，沿着材料、手艺与器物，继续走进山河百工图。</p><div class="intro-counts"><span><b>12</b> 类材料</span><span><b>15</b> 类工艺</span><span><b>7</b> 种用途</span></div></div><div class="intro-still" aria-hidden="true"><span class="still-ring"></span><span class="still-icon" data-icon="M04"></span><span class="still-icon" data-icon="M01"></span><span class="still-icon" data-icon="U02"></span><i>材<br>以<br>成<br>器</i><small>一方水土，一脉手艺</small></div></section>
+    <section class="catalogue" id="catalogue" aria-label="符号与材料目录">
+      <div class="catalogue-tools"><div class="category-tabs" role="group" aria-label="浏览分类"><button type="button" data-group-filter="all" aria-pressed="true">全部 <small>34</small></button><button type="button" data-group-filter="material" aria-pressed="false">识材 <small>12</small></button><button type="button" data-group-filter="technique" aria-pressed="false">知艺 <small>15</small></button><button type="button" data-group-filter="use" aria-pressed="false">成器 <small>7</small></button></div><form class="lexicon-search" role="search"><label class="sr-only" for="iconSearch">搜索材料、技艺、用途或地域</label><span aria-hidden="true">⌕</span><input type="search" id="iconSearch" placeholder="搜材料、技艺、用途或地域" autocomplete="off"><button type="button" id="clearIconSearch" aria-label="清空搜索" hidden>×</button></form></div>
+      <div class="catalogue-caption"><p id="resultCount" role="status">共 34 枚符号 · 点击展开释义</p><p>色彩与地图中的材料及分类相对应</p></div>
+      <div id="iconSections"></div><div class="empty-state" id="emptyState" hidden><b>这一页，还没有找到。</b><p>试试「竹」「茶具」或「苏州」，也可以回到全部符号。</p><button type="button" id="resetCatalogue">清空条件</button></div>
+    </section>
+    <section class="reading-note"><span>读谱小记</span><p>材料图标沿用地图中的十二种材料色；工艺以黛蓝相系，用途以赭红相认。图标概括形态，文字保留细节。地图中同类细分技法共用工艺符号，悬停或点击可读到具体名称。</p><a href="map.html">带着这份小谱，去探索 ↗</a></section>
+  </main>
+  <footer><span>材以成器 · 百工小谱</span><p>材料与技艺说明来自本站收录资料，具体项目可继续查阅原始来源。</p><a href="index.html">回到首页 ↑</a></footer>
+  <dialog id="iconDialog" aria-labelledby="detailName"><div class="dialog-bar"><span id="detailCategory">识材</span><button type="button" id="closeIconDialog" aria-label="关闭说明">×</button></div><div class="detail-layout"><div class="symbol-panel"><div id="detailSymbol"></div><p id="detailClue"></p><div class="symbol-pager"><button type="button" id="previousIcon" aria-label="上一枚图标">←</button><span id="detailPosition"></span><button type="button" id="nextIcon" aria-label="下一枚图标">→</button></div></div><article class="detail-reading"><p class="eyebrow" id="detailKicker"></p><h2 id="detailName"></h2><p id="detailMeaning" class="detail-meaning"></p><dl id="detailFacts"></dl><div class="detail-actions"><a id="exploreIcon" class="primary-action" href="map.html">在地图中看相关技艺 ↗</a><a id="downloadIcon" href="icons/M04.svg" download>下载图标 ↓</a></div></article></div><section class="related-reading"><div><h3>沿此线索，继续读艺</h3><span id="relatedCount"></span></div><div id="relatedProjects" class="related-projects"></div></section><p class="dialog-note">图形用于概括和识别；具体材料与工序，以各项目资料为准。</p></dialog>
+<script src="atmosphere.js?v=music-4"></script></body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e8dfc9">
+  <title>材以成器｜一卷五层静态视觉</title>
+  <meta name="description" content="以时代、地域、材料、技艺与用途五层结构汇聚中国传统材料技艺数据。">
+  <link rel="stylesheet" href="paper-texture.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23e8dfc9'/%3E%3Cpath d='M13 19h38M13 32h38M13 45h38' stroke='%232c3c38' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23a34835'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./concept.css?v=1">
+</head>
+<body>
+  <main class="concept-shell">
+    <header class="masthead">
+      <div class="title-lockup">
+        <div class="seal" aria-hidden="true">材</div>
+        <div>
+          <p>中华传统材料技艺信息图谱</p>
+          <h1>材以成器</h1>
+        </div>
+      </div>
+      <div class="intro">
+        <p>一卷五层 · 天时、地域、材料、技艺、器用</p>
+        <p>41项工艺研究样本 · 12类传统材料 · 1,315条关系</p>
+      </div>
+      <div class="edition">静态构图试稿<br><span>2026 · 10</span></div>
+    </header>
+
+    <nav class="filter-prototype" aria-label="后续筛选结构示意">
+      <span class="filter-caption">筛选印章</span>
+      <button class="filter-chip active" type="button" disabled>全貌</button>
+      <button class="filter-chip" type="button" disabled>材料</button>
+      <button class="filter-chip" type="button" disabled>时代</button>
+      <button class="filter-chip" type="button" disabled>地域</button>
+      <button class="filter-chip" type="button" disabled>技法</button>
+      <button class="filter-chip" type="button" disabled>用途</button>
+      <span class="filter-note">静态稿展示未来筛选位置；当前呈现全部数据</span>
+    </nav>
+
+    <figure class="atlas-frame">
+      <div class="corner corner-top-left"></div>
+      <div class="corner corner-top-right"></div>
+      <svg id="atlas" viewBox="0 0 1600 920" role="img" aria-labelledby="atlas-title atlas-desc">
+        <title id="atlas-title">材以成器一卷五层信息图谱</title>
+        <desc id="atlas-desc">从上至下依次展示时代项目数量、地域分布、十二类材料与四十一项工艺项目、技法类别和主要用途。</desc>
+      </svg>
+      <figcaption>
+        <span>节点大小表示项目关系数量</span>
+        <span>实心色表示材料类别</span>
+        <span>弧线连接项目与技法、器用</span>
+        <span>未标注名称的节点仍保留在全量结构中</span>
+      </figcaption>
+    </figure>
+
+    <footer class="concept-footer">
+      <p>阅读顺序：先看时代起伏，再循材料脉络进入项目，最后落到技法与器用。</p>
+      <a href="./index.html">查看上一版交互原型</a>
+    </footer>
+  </main>
+
+  <script src="./data.js?v=1"></script>
+  <script src="./concept.js?v=2"></script>
+</body>
+</html>

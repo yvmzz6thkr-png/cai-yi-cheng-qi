@@ -1,0 +1,5 @@
+.gsap-motion .network-node,.gsap-motion .network-edge { transition:none; }
+.gsap-motion .network-world { will-change:transform; }
+.gsap-motion #timelineBars i { transition:background-color .5s ease,opacity .5s ease; }
+.gsap-motion .view-button,.gsap-motion #eraTicks button { transition:background-color .25s ease,color .25s ease; }
+@media(prefers-reduced-motion:reduce) { .gsap-motion .network-world { will-change:auto; } .gsap-motion #timelineBars i,.gsap-motion .view-button,.gsap-motion #eraTicks button { transition:none; } }

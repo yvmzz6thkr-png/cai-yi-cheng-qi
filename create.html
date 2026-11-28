@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eeeade">
+  <title>百工工坊｜材以成器</title>
+  <meta name="description" content="展开一卷百工，走近一门手艺。以鼠标或摄像头手势，亲手体验修坯、施釉与装匣。">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="create.css"><link rel="stylesheet" href="paper-texture.css">
+  <link rel="stylesheet" href="atmosphere.css?v=music-5"><link rel="stylesheet" href="workshop-lab.css">
+  <link rel="stylesheet" href="camera-hands.css"><link rel="stylesheet" href="site-header.css">
+  <link rel="stylesheet" href="creation-scroll.css?v=craft-r28">
+  <link rel="stylesheet" href="creation-layout.css?v=craft-r2">
+  <link rel="stylesheet" href="craft-scene.css?v=craft-r15"><link rel="stylesheet" href="craft-atelier.css?v=craft-r18"><link rel="stylesheet" href="craft-gallery.css?v=craft-r28">
+  <link rel="stylesheet" href="creation-refinement.css?v=craft-r28">
+</head>
+<body class="scroll-studio" data-create-view="categories" data-creation-version="craft-r15">
+<a class="creation-skip" href="#flowTitle">跳到创作内容</a>
+<header class="workshop-header masthead site-header">
+  <a class="brand" href="index.html" aria-label="返回首页"><img class="brand-logo" src="logo.svg" alt="" width="46" height="46"><span><b>材以成器</b><small>中国传统材料技艺图谱</small></span></a>
+  <div class="title-block"><h1>山河百工图</h1></div>
+  <div class="header-actions"><nav class="atlas-nav" aria-label="站点分区"><a href="icon-study.html">小谱</a><a href="map.html">探索</a><a href="create.html" class="active" aria-current="page">创作</a></nav><span class="count-mark"><b>41</b><small>项技艺</small></span><a class="ink-button" href="map.html">归于全图</a></div>
+</header>
+<nav class="creation-subnav canvas-tools" aria-label="图谱导航">
+  <a href="map.html">探索图谱</a><a href="icon-study.html">工艺小谱</a><a href="map.html?view=people">寻访匠人</a><span class="subnav-separator" aria-hidden="true"></span>
+  <button id="ambienceToggle" type="button" class="ambience-toggle" aria-label="打开背景音乐设置" aria-expanded="false" aria-controls="musicPanel"><i aria-hidden="true"><b></b><b></b><b></b></i><span>听山河</span></button>
+</nav>
+<script src="atmosphere.js?v=music-5"></script>
+<nav class="creation-progress" aria-label="创作进程"><span>百工 · 亲手成器</span><button type="button" data-flow="categories" aria-current="step">选工艺</button><button type="button" data-flow="projects">选技艺</button><button type="button" data-flow="experience">作品与体验</button></nav>
+<main class="creation-shell">
+  <div class="flow-top">
+    <div class="flow-heading"><div class="flow-heading-actions"><button id="flowBack" class="text-button flow-back" type="button" hidden>返回工艺</button><button id="craftIntroButton" class="craft-intro-button" type="button" aria-haspopup="dialog" aria-controls="craftIntroDialog" hidden>技艺介绍</button></div><div class="flow-title-line"><h1 id="flowTitle" tabindex="-1">选一门工艺</h1><p id="flowSubtitle">收卷为脊，展卷见艺。</p></div></div>
+    <p id="flowContext" class="flow-context">十五种工艺，<br>承载日用之美与山河之材。</p>
+  </div>
+  <section id="categoryView" class="category-view" aria-label="工艺卷轴">
+    <div id="scrollShelf" class="scroll-shelf" tabindex="0" role="region" aria-label="十五类工艺卷轴，可横向滚动">
+      <div id="shelfTrack" class="shelf-track" role="list"></div>
+    </div>
+    <div class="shelf-footer"><p>滚轮横移，悬停展卷。</p></div>
+    <p class="stage-note">选择一门工艺，展开其中的手艺。</p>
+  </section>
+  <section id="projectView" class="project-view" aria-label="选择具体技艺" hidden>
+    <div class="unrolled-scroll project-scroll">
+      <img class="scroll-end scroll-end-left" src="images/creation/scroll-roll.png" alt="" aria-hidden="true">
+      <div class="scroll-paper">
+        <div id="craftCarousel" class="craft-carousel" tabindex="0" role="region" aria-roledescription="轮播" aria-label="悬停查看，左右滑动选择技艺"><div id="carouselTrack" class="carousel-track"></div></div>
+        <div class="project-detail">
+          <button type="button" id="previousProject" class="carousel-arrow previous" aria-label="上一项技艺"><span aria-hidden="true">‹</span></button>
+          <div class="project-focus" aria-live="polite" aria-atomic="true"><h2 id="projectName"></h2><p id="projectActions"></p><div class="project-primary"><button id="startProject" type="button" class="outline-button">开始体验 <span aria-hidden="true">→</span></button><button id="projectMedia" type="button" class="text-button">工序与来源 <span aria-hidden="true">↗</span></button></div></div>
+          <div class="project-counter"><span id="projectPosition">01 / 05</span><button type="button" id="nextProject" class="carousel-arrow" aria-label="下一项技艺"><span aria-hidden="true">›</span></button></div>
+        </div>
+      </div>
+      <img class="scroll-end scroll-end-right" src="images/creation/scroll-roll.png" alt="" aria-hidden="true">
+    </div>
+    <p class="stage-note">光标滑过，细看一门手艺 · 点击进入体验</p>
+  </section>
+  <section id="experienceView" class="experience-view" aria-label="亲手体验技艺" hidden>
+    <div id="joineryWorkbench" class="unrolled-scroll experience-scroll" hidden>
+      <img class="scroll-end scroll-end-left" src="images/creation/scroll-roll.png" alt="" aria-hidden="true">
+      <div class="scroll-paper experience-paper joinery-paper">
+        <div class="joinery-main">
+          <ol id="joinerySteps" class="celadon-steps" aria-label="木作工序"><li><button type="button" data-diy-step="0" aria-current="step"><span>01</span>开榫</button></li><li><button type="button" data-diy-step="1" aria-current="false"><span>02</span>试合</button></li><li><button type="button" data-diy-step="2" aria-current="false"><span>03</span>敲合</button></li><li><button type="button" data-diy-step="3" aria-current="false"><span>04</span>验榫</button></li></ol><p class="diy-step-hint">比 1、2、3 切换工序 · 第 4 步可点选或握拳选中</p>
+          <div id="joineryStage" class="joinery-stage" tabindex="0" role="application" aria-label="立体榫卯工作台，拖木件定位，拖空白转动；键盘1或2选墨线，空格走锯或去料，R转件，方向键微调，回车试合或敲合"><canvas id="joineryCanvas"></canvas><span id="joineryContact" class="contact-state">拖动空白，转动观察</span><span class="joinery-axis">Y ↑<br>X →　Z ↗</span><p id="joineryUnsupported" hidden>当前浏览器无法启动立体工作台，请开启硬件加速后重试。</p></div>
+          <div id="joineryTools" class="joinery-tools" role="group" aria-label="木作工具"><button type="button" data-jtool="saw" aria-pressed="true"><img src="images/creation/joinery-saw.webp" alt="">手锯</button><button type="button" data-jtool="chisel" aria-pressed="false"><img src="images/creation/joinery-chisel.webp" alt="">平凿</button><button type="button" data-jtool="mallet" aria-pressed="false"><img src="images/creation/joinery-mallet.webp" alt="">木槌</button></div>
+          <div id="joineryNudge" class="joinery-nudge" role="group" aria-label="微调木件位置" hidden><span>微调</span><button type="button" data-nudge="left" aria-label="木件向左微调">←</button><button type="button" data-nudge="up" aria-label="木件向上或向后微调">↑</button><button type="button" data-nudge="down" aria-label="木件向下或向前微调">↓</button><button type="button" data-nudge="right" aria-label="木件向右微调">→</button><output id="joineryOffset"></output></div>
+          <div class="joinery-view-controls"><button type="button" id="joineryRotate">转件 90° <kbd>R</kbd></button><button type="button" id="joinerySection" aria-pressed="false">透看卯眼</button><button type="button" id="joineryView">复位视角</button><button type="button" id="joineryReset">重做</button></div>
+        </div>
+        <aside class="celadon-guide joinery-guide"><div class="guide-heading"><h2 id="joineryAction">循墨开榫</h2><span id="joineryKind"></span></div><p id="joineryInstruction" class="celadon-instruction"></p><p id="joineryFeedback" class="celadon-feedback" role="status"></p><div id="joineryDetail" class="joinery-detail"></div><div class="joinery-guide-actions"><button type="button" id="joineryAlign" class="outline-button">沿榫向试推 →</button><button type="button" id="joineryStrike" class="outline-button">敲合一槌</button><button type="button" id="joineryTest" class="outline-button">试拉验榫</button><button type="button" id="joineryExplode" class="text-button" aria-pressed="false">拆开看咬合</button></div><div class="joinery-camera"><p>张掌定位 · 握拳选中<br>握拳拿稳 · 张手释放</p><button type="button" id="joineryCamera" class="text-button">启用摄像头手势 ↗</button><div id="joineryCameraDock"></div></div><p class="joinery-keyboard">拖木件定位 · R 转件 · 方向键微调<br>拖空白转动视角 · 滚轮缩放</p><button type="button" id="joineryNext" class="primary">完成开榫后试合 →</button><button type="button" id="joinerySave" class="text-button" hidden>保存我的结构 ↓</button></aside>
+      </div><img class="scroll-end scroll-end-right" src="images/creation/scroll-roll.png" alt="" aria-hidden="true">
+    </div>
+    <div id="celadonWorkbench" class="unrolled-scroll experience-scroll" hidden>
+      <img class="scroll-end scroll-end-left" src="images/creation/scroll-roll.png" alt="" aria-hidden="true">
+      <div class="scroll-paper experience-paper">
+        <div class="celadon-main">
+          <ol id="celadonSteps" class="celadon-steps" aria-label="体验工序"><li><button type="button" data-diy-step="0" aria-current="step"><span>01</span>修坯</button></li><li><button type="button" data-diy-step="1" aria-current="false"><span>02</span>施青釉</button></li><li><button type="button" data-diy-step="2" aria-current="false"><span>03</span>装匣</button></li><li><button type="button" data-diy-step="3" aria-current="false"><span>04</span>观色</button></li></ol><p class="diy-step-hint">比 1、2、3 切换工序 · 第 4 步可点选或握拳选中</p>
+          <div id="celadonStage" class="celadon-stage" tabindex="0" role="application" aria-label="青瓷互动操作台：点击落手，移动工具，再次点击抬起"><canvas id="celadonCanvas" aria-label="实时变化的青瓷器坯"></canvas><span id="celadonContact" class="contact-state">工具已抬起</span><div id="celadonDemo" class="demo-banner" hidden>交互示范中 <button type="button" id="stopDemo">结束示范</button></div></div>
+          <div id="celadonTools" class="celadon-tools" aria-label="选择操作工具"></div>
+          <div class="celadon-small-actions"><button id="celadonUndo" type="button" class="text-button">撤销这一刀</button><button id="celadonReset" type="button" class="text-button">重新开始</button></div>
+        </div>
+        <aside class="celadon-guide" aria-label="当前动作和手势提示">
+          <div class="guide-heading"><h2 id="celadonAction">先修圈足</h2><button id="celadonShowDemo" type="button" class="text-button">看示范 <span aria-hidden="true">▷</span></button></div>
+          <p id="celadonInstruction" class="celadon-instruction">刀口贴近圈足，轻轻修去凸起。</p>
+          <p id="celadonFeedback" class="celadon-feedback" role="status">选一把工具，再把刀口移到器坯上。</p>
+          <div class="gesture-directions"><p><img src="images/creation/gesture-pinch.svg" alt="" width="34" height="34"><span id="celadonPinchHint">握拳落刀 · 张手抬刀</span></p><p><img src="images/creation/gesture-move.svg" alt="" width="34" height="34"><span id="celadonMoveHint">握拳移动：控制刀口</span></p></div>
+          <div id="celadonCameraDock" class="celadon-camera-dock"><div id="cameraWelcome" class="camera-welcome"><img src="images/creation/gesture-move.svg" alt="" width="40" height="40"><p>也可以用双手，隔空问艺。</p><button id="celadonEnableCamera" type="button" class="outline-button">启用摄像头手势</button><small>仅在本机识别，不录制、不上传</small></div></div>
+          <div class="input-mode" role="group" aria-label="输入方式"><button id="celadonMouseMode" type="button" aria-pressed="true">鼠标操作</button><button id="celadonCameraMode" type="button" aria-pressed="false">摄像头手势</button></div>
+          <p id="celadonInputHint" class="celadon-input-hint">点击切换落刀 / 抬刀，移动鼠标控制工具。</p>
+          <button id="celadonNext" type="button" class="primary">进入施釉 <span aria-hidden="true">→</span></button>
+          <button id="celadonSave" type="button" class="text-button" hidden>保存我的作品 ↓</button>
+        </aside>
+      </div>
+      <img class="scroll-end scroll-end-right" src="images/creation/scroll-roll.png" alt="" aria-hidden="true">
+    </div>
+    <div id="legacyWorkbench" hidden>
+<div id="sourceOrbit" class="source-orbit" aria-label="相关作品参照"></div>
+<div class="experience-layout"><section class="workbench" aria-label="手势操作工作台"><div class="bench-heading"><div><span class="eyebrow" id="toolEyebrow"></span><h2 id="toolTitle"></h2></div><span id="toolState"></span></div><div id="toolStage" class="tool-stage" tabindex="0" role="group" aria-label="交互工作台"></div><p class="bench-feedback" id="feedback" aria-live="polite"></p><div class="gesture-readout"><span id="gestureLabel">鼠标 / 触屏 / 摄像头手势</span><meter id="gestureMeter" min="0" max="1" value="0" aria-label="当前操作进度"></meter><output id="gestureValue">等待落手</output></div></section>
+<aside class="craft-result"><p class="eyebrow">由你留下的痕迹</p><h2 id="resultTitle"></h2><div id="samplePreview" class="sample-preview" aria-label="作品实时预览"></div><p class="result-stat"><b id="resultCount">0</b><span id="resultUnit"></span></p><p class="result-description" id="resultDescription"></p><div class="result-actions"><button type="button" id="undoAction">撤销</button><button type="button" id="resetCraft">重新开始</button><button type="button" id="downloadCraft">保存我的作品 ↓</button></div><button id="toggleTools" class="text-button" type="button" aria-expanded="false" aria-controls="craftTools">材料与工具设置 ↓</button><div id="craftTools" hidden><section id="craftSettings" aria-label="工具设置"></section><p id="interactionGuide"></p></div><a id="experienceExplore" href="map.html">回到探索查看这项技艺 ↗</a></aside></div>
+<div class="process-dock"><div id="processActions" class="process-actions" aria-label="工艺操作步骤"></div><p>工艺动作的简化体验 · 作品保存在本机，可随时返回继续</p></div><details class="craft-source"><summary>材料、工序与图像来源</summary><p id="craftContext"></p><div id="techniqueTags"></div><ol id="sourceProcess"></ol><a id="craftSource" target="_blank" rel="noreferrer">查阅技艺资料 ↗</a><div id="sourceCredits"></div><div id="relatedCrafts"></div></details>
+</div>
+    <p class="experience-note">一段工艺动作的数字体验。器形与操作痕迹保存在本机。</p>
+  </section>
+  <p id="creationStatus" class="creation-status" role="status">正在整理百工图谱…</p>
+</main>
+<dialog id="craftMediaDialog" class="craft-media-dialog" aria-labelledby="mediaTitle"><div class="media-heading"><h2 id="mediaTitle">工序与来源</h2><button id="closeCraftMedia" type="button" aria-label="关闭工序与来源">关闭 ×</button></div><div id="mediaContent"></div></dialog>
+<dialog id="craftIntroDialog" class="craft-media-dialog craft-intro-dialog" aria-labelledby="craftIntroTitle"><div class="media-heading"><h2 id="craftIntroTitle"></h2><form method="dialog"><button type="submit" autofocus>关闭 ×</button></form></div><p id="craftIntroText"></p><dl id="craftIntroFacts"></dl><div id="craftIntroSource"></div></dialog>
+<dialog id="sessionSummary" class="session-summary" aria-labelledby="sessionTitle"><p class="session-eyebrow">收下这一段手艺</p><h2 id="sessionTitle">当前进度已保留</h2><p id="sessionMessage"></p><p class="session-camera-note">摄像头已关闭。也可以继续用鼠标体验。</p><button type="button" class="primary session-close">继续看看 →</button></dialog>
+<dialog id="diyResult" class="atelier-reference-dialog diy-result" aria-labelledby="diyResultTitle"><div class="atelier-reference-heading"><h2 id="diyResultTitle">我的作品</h2><button id="diyResultEdit" type="button">继续创作</button></div><canvas id="diyResultCanvas" width="1600" height="1100" role="img"></canvas><p id="diyResultCaption"></p><button id="diyResultDownload" type="button" class="primary">保存作品 PNG ↓</button></dialog>
+<div class="legacy-controls" hidden><div class="craft-tabs"></div><select id="craftProject" aria-label="具体技艺"></select></div>
+<script src="vendor/gsap/gsap.min.js"></script><script src="data.js"></script><script src="craft-experiences.js?v=craft-r28"></script><script src="create.js"></script><script src="workshop-lab.js"></script><script src="celadon-workshop.js?v=craft-r28"></script><script src="creation-scroll.js?v=craft-r28"></script><script src="hand-gestures.js?v=craft-r25"></script><script src="camera-hands.js?v=craft-r28"></script>
+</body>
+</html>

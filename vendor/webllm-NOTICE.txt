@@ -1,0 +1,8 @@
+WebLLM 0.2.86, MLC AI. Apache-2.0 (see webllm-LICENSE.txt).
+Source: https://github.com/mlc-ai/web-llm
+Vendored from the official npm package @mlc-ai/web-llm@0.2.86, lib/index.js,
+minified with the project's existing esbuild. No runtime CDN JavaScript import.
+Package integrity: sha512-plciXBCYtY7iTKHzEcsqOfSO+s5u8NqMYFPnHmRbsN8CEdKcolgXIoGLPbzO6FtJHV43m7YP00x6qQ6Kb8CJJw==
+Model: mlc-ai/Qwen3-4B-q4f16_1-MLC (or q4f32_1 when shader-f16 unavailable),
+derived from Qwen/Qwen3-4B, Apache-2.0. Official model repository supplies artifacts.
+Model weights are downloaded on user activation; they are not included in this repository.

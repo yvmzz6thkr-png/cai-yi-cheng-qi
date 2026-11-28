@@ -1,0 +1,37 @@
+/* Keep the resize controls visible while the introduction scrolls. */
+.detail-sheet {
+  --detail-panel-top: var(--panel-top);
+  display: flex;
+  flex-direction: column;
+  bottom: auto;
+  width: var(--detail-width, 360px);
+  height: var(--detail-height, calc(100% - var(--detail-panel-top) - var(--panel-bottom)));
+  max-width: calc(100% - 32px);
+  max-height: calc(100% - var(--detail-panel-top) - 16px);
+  padding: 0;
+  overflow: hidden;
+}
+.detail-sheet.has-content { overflow: hidden; }
+body[data-view=people] .detail-sheet { --detail-panel-top: 240px; }
+.detail-scroll { position: relative; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: 22px 22px 30px; }
+.detail-size-tools { display: flex; align-items: center; gap: 8px; flex-shrink: 0; min-height: 38px; padding: 0 10px 0 0; border-top: 1px solid rgba(107,99,71,.25); background: #ece6d3; color: #735d46; font: 10px/1.5 var(--serif); }
+.detail-size-tools button { color: inherit; background: transparent; border: 0; font: inherit; }
+.detail-resize-grip { align-self: stretch; width: 40px; cursor: nesw-resize; touch-action: none; user-select: none; font-size: 23px !important; }
+.detail-size-reset { margin-left: auto; padding: 8px 4px; cursor: pointer; white-space: nowrap; }
+.detail-size-tools button:hover { color: #9d4937; background: rgba(157,73,55,.07); }
+.detail-size-tools button:focus-visible { outline: 2px solid #9d4937; outline-offset: -3px; }
+.detail-sheet.is-resizing { user-select: none; }
+@media (max-width: 700px) {
+  .detail-sheet, .detail-sheet.has-content {
+    bottom: auto;
+    width: auto;
+    max-width: none;
+    max-height: calc(100% - var(--detail-panel-top) - 8px);
+    padding: 0;
+  }
+  body[data-view=people] .detail-sheet { --detail-panel-top: 304px; }
+  .detail-scroll { padding: 20px 18px 28px; }
+  .detail-size-tools { min-height: 44px; }
+  .detail-resize-grip { width: 44px; }
+  .detail-size-reset { min-height: 44px; }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" seed="19" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope=".25" intercept=".54"/><feFuncG type="linear" slope=".22" intercept=".50"/><feFuncB type="linear" slope=".19" intercept=".42"/><feFuncA type="linear" slope=".45"/></feComponentTransfer></filter>
+    <filter id="pulp"><feTurbulence type="fractalNoise" baseFrequency=".018 .19" numOctaves="3" seed="7" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .15"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="640" height="320" fill="#e8dcc0"/>
+  <rect width="640" height="320" filter="url(#grain)" opacity=".72"/>
+  <rect width="640" height="320" filter="url(#pulp)" opacity=".65"/>
+  <g fill="none" stroke="#746246" stroke-width=".65" stroke-linecap="round" opacity=".21">
+    <path d="M12 28q24 4 40-2m48 18q8 1 16-3m13 19q36-7 58-4m53 17q27 0 41-4m60-25q23 9 36 4m17 13q36-6 49-1m51-31q19 4 37-1m22 25q28-8 49-4"/>
+    <path d="M32 106q28-3 41-1m33 11q30 3 49-2m27 8q20-4 34-3m39-21q32 10 58 5m39 17q18-8 30-5m50 7q28 5 51-4m39 10q29-6 53-3m20-24q28 4 44-1"/>
+    <path d="M6 183q31 6 51-2m39 23q30-9 52-5m22 12q30 3 53-3m50-16q23 4 42-1m54 15q19-6 43-4m35-18q20 4 38 2m45 17q30 2 50-4m16 12q29-5 45-4"/>
+    <path d="M23 278q25-7 47-2m27-25q31 4 49-1m38 25q34-7 58-5m27 16q25 5 48 0m39-26q23-5 37-1m30 18q26 0 42-3m53-15q32 3 55-2m29 25q20-3 32-1"/>
+    <path d="M47 48l5 16m105-36l-4 20m146 11l6 18m143-20l-3 17m123 8l6 19M73 143l-4 20m147-12l5 17m147-10l-3 13m148-10l4 18M45 219l6 18m124-9l-5 13m138-2l6 13m136-9l-4 20m132-15l5 16" stroke-width=".4"/>
+  </g>
+  <g fill="#8c7957" opacity=".22"><circle cx="74" cy="44" r=".8"/><circle cx="234" cy="76" r="1"/><circle cx="405" cy="41" r=".7"/><circle cx="584" cy="136" r="1"/><circle cx="131" cy="215" r=".9"/><circle cx="336" cy="272" r=".7"/><circle cx="486" cy="240" r="1"/></g>
+</svg>

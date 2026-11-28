@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#c8b993" />
+  <meta name="description" content="材以成器：探索地域、材料与技艺关系，进入材料创作实验。" />
+  <title>材以成器｜中国传统材料技艺图谱</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="home-enhanced.css" />
+  <link rel="stylesheet" href="paper-texture.css" />
+  <link rel="stylesheet" href="home-entry.css" />
+  <link rel="stylesheet" href="atmosphere.css?v=music-4" />
+  <link rel="stylesheet" href="atlas-motion.css" />
+</head>
+<body>
+  <div class="work-flicker" id="workFlicker" aria-hidden="true">
+    <figure class="active" data-tone="#9a703c" data-material="蚕丝" data-caption="南京云锦 · 木机妆花"><img src="images/p002-nanjing-brocade.jpg" alt="" /></figure>
+    <figure data-tone="#985b50" data-material="棉麻" data-caption="黎族织锦 · 经纬成纹"><img src="images/p006-li-textiles.jpg" alt="" /></figure>
+    <figure data-tone="#315b72" data-material="天然染料" data-caption="蓝印花布 · 晒布成景"><img src="images/p007-blue-calico.jpg" alt="" /></figure>
+    <figure data-tone="#4e4a3f" data-material="木" data-caption="斗拱营造 · 层木承力"><img src="images/p022-dougong.jpg" alt="" /></figure>
+    <figure data-tone="#ad8a49" data-material="石" data-caption="青田石雕 · 因色施艺"><img src="images/p029-qingtian-stone.jpg" alt="" /></figure>
+    <figure data-tone="#4c7f83" data-material="金属与珐琅" data-caption="景泰蓝 · 掐丝点蓝"><img src="images/p031-cloisonne.jpg" alt="" /></figure>
+    <figure data-tone="#6e3d32" data-material="天然大漆" data-caption="扬州漆器 · 髹漆嵌钿"><img src="images/p037-yangzhou-lacquer.jpg" alt="" /></figure>
+    <figure data-tone="#686052" data-material="竹与纸" data-caption="斩竹漂塘 · 纸从竹生"><img src="images/p011-bamboo-paper.jpg" alt="" /></figure>
+  </div>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <header class="entry-header">
+    <a href="index.html" class="mini-brand"><img src="logo.svg" alt="" /><span>材以成器</span></a>
+    <p>中国传统材料技艺图谱</p>
+    <span id="slideIndex">01 / 08</span>
+  </header>
+
+  <main class="entry-stage">
+    <div class="narrative-band">
+      <div class="title-cluster">
+        <p>一方水土 · 一脉手艺</p>
+        <h1 class="entry-title" aria-label="材以成器"><span aria-hidden="true" style="--i:0">材</span><span aria-hidden="true" style="--i:1">以</span><span aria-hidden="true" style="--i:2">成</span><span aria-hidden="true" style="--i:3">器</span></h1>
+        <h2>MATERIALS BECOME OBJECTS</h2>
+        <div class="work-caption"><span id="activeMaterial">蚕丝</span><b id="activeWorkLabel">南京云锦 · 木机妆花</b></div>
+        <a class="home-ask" href="map.html?ask=1&amp;voice=1"><span>问图 AI</span> 开口唤起 · 首次需允许麦克风 ↗</a>
+      </div>
+      <nav class="entry-nav" aria-label="进入不同板块">
+        <a href="icon-study.html" data-target="learn"><small>壹 / LEARN</small><b>小谱 <i>↗</i></b><span>识材 · 辨形 · 读艺</span></a>
+        <a href="map.html" data-target="explore"><small>贰 / EXPLORE</small><b>探索 <i>↗</i></b><span>器物 · 地域 · 材料</span></a>
+        <a href="create.html" data-target="create"><small>叁 / CREATE</small><b>创作 <i>↗</i></b><span>工具 · 操作 · 成器</span></a>
+      </nav>
+    </div>
+    <div class="slide-controls" aria-label="背景作品轮播"><button id="previousWork" type="button" aria-label="上一幅作品">←</button><button id="pauseWorks" type="button" aria-pressed="false">暂停轮播</button><button id="nextWork" type="button" aria-label="下一幅作品">→</button></div>
+  </main>
+
+  <footer class="entry-footer">
+    <span>12 MATERIAL FAMILIES · 41 CRAFT TRADITIONS</span>
+    <span>图像来自图鉴中的可核验参照</span>
+  </footer>
+
+  <script src="vendor/gsap/gsap.min.js"></script>
+<script src="atlas-motion.js"></script>
+<script src="home.js"></script>
+  <script src="atmosphere.js?v=music-4"></script>
+</body>
+</html>

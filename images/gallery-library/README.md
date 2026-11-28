@@ -1,0 +1,1379 @@
+# 展厅作品图录与图像来源
+
+每条记录保留作品名称、归属说明、作者/摄影署名、来源页与原始版权状态。作品组合图只计一项；未将制作过程、海报、重复局部图算作新作品。没有开放许可标识的图像仍由原权利人保留版权。
+
+图像处理仅进行方向校正、等比缩放及 WebP 编码，不补绘细节、不移除原有署名。放大不超出原图像素上限。
+
+## P001
+
+- 成都博物馆藏蜀锦联珠双鸟纹（craft_example）
+  - 图像：`images/p001-ph101.png`
+  - 出处：https://commons.wikimedia.org/wiki/File:Shu_brocade,_Chengdu_Museum.png
+  - 署名：Unknown authorUnknown author
+  - 版权：Public domain
+- 四川博物院几何团花纹蜀锦（craft_example）
+  - 图像：`images/gallery-library/tx-p001-9958396875.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Sichuan_(Shu)_Brocade_(9958396875).jpg
+  - 署名：Gary Todd
+  - 版权：CC0
+- 蜀锦《金陵十二钗》（craft_example）
+  - 图像：`images/gallery-library/tx-p001-jinling.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：成都古蜀蜀锦研究所／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 蜀锦《狮鹤团花》（craft_example）
+  - 图像：`images/gallery-library/tx-p001-shihe.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：成都古蜀蜀锦研究所／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 蜀锦《宝相凤纹锦》（craft_example）
+  - 图像：`images/gallery-library/tx-p001-baoxiang.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：成都古蜀蜀锦研究所／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 蜀锦《宝蓝青花锦》（craft_example）
+  - 图像：`images/gallery-library/tx-p001-baolan.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：成都古蜀蜀锦研究所／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- “五星出东方利中国”锦护膊（category_reference）
+  - 图像：`images/p001-ph102.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Five_Stars_Rising_in_the_East_Benefiting_for_the_Central_Plains_armband_(20230921114351).jpg
+  - 署名：N509FZ
+  - 版权：CC BY-SA 4.0
+
+## P002
+
+- 云锦辟邪纹样的当代应用（craft_example）
+  - 图像：`images/p002-ph103.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Yunjin_brocade_of_Bixie_on_CR400BF-AS-3269_(20260623105816).jpg
+  - 署名：N509FZ
+  - 版权：CC BY-SA 4.0
+- 金文《真金孔雀羽大团龙》地屏（craft_example）
+  - 图像：`images/gallery-library/tx-p002-gold-dragon.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：金文／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 金文《万里长城》（craft_example）
+  - 图像：`images/gallery-library/tx-p002-great-wall.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：金文／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 金文《朱元璋》（craft_example）
+  - 图像：`images/gallery-library/tx-p002-zhu-yuanzhang.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：金文／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+
+## P003
+
+- 宋锦复制品展览（craft_example）
+  - 图像：`images/p003-ph173.jpg`
+  - 出处：https://www.ihchina.cn/tuji_details/20003.html
+  - 署名：张小平／中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 钱小萍《宋锦唐卡》（craft_example）
+  - 图像：`images/gallery-library/tx-p003-thangka.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：钱小萍／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 钱小萍《枫桥夜泊》（craft_example）
+  - 图像：`images/gallery-library/tx-p003-fengqiao.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：钱小萍／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 灵鹫球路纹锦（宋锦仿制品）（craft_example）
+  - 图像：`images/gallery-library/tx-p003-lingjiu.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：钱小萍／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 菱格四合如意纹锦（清代纹锦复制）（craft_example）
+  - 图像：`images/gallery-library/tx-p003-lingge.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：钱小萍／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 蔓草纹加金细锦（宋锦复制品）（craft_example）
+  - 图像：`images/gallery-library/tx-p003-mancao.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：钱小萍工作室／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+
+## P004
+
+- 朱克柔《缂丝莲塘乳鸭图》（craft_example）
+  - 图像：`images/p004-kesi.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%9C%B1%E5%85%8B%E6%9F%94%E7%BC%82%E4%B8%9D%E8%8E%B2%E5%A1%98%E4%B9%B3%E9%B8%AD%E5%9B%BE.jpg
+  - 署名：朱克柔／上海博物馆
+  - 版权：Public domain
+- 明代缂丝补子（craft_example）
+  - 图像：`images/p004-ph104.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:WLA_vanda_Ming_Rank_Badge_silk_tapestry.jpg
+  - 署名：Wikipedia Loves Art participant "Va_Va_Val"
+  - 版权：CC BY-SA 2.5
+- 清代缂丝缠枝莲纹织物（craft_example）
+  - 图像：`images/p004-ph105.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Kesi_tapestry_with_lotus_scroll_design,_China,_Qing_dynasty,_1700s_AD,_flat-weave_brocade_with_silk_and_metallic_threads_-_Portland_Art_Museum_-_Portland,_Oregon_-_DSC08474.jpg
+  - 署名：Daderot
+  - 版权：Public domain
+- 顾建东缂丝《虢国夫人游春图》（craft_example）
+  - 图像：`images/gallery-library/tx-p004-guoguo.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：顾建东／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 顾建东缂丝《簪花仕女图》（craft_example）
+  - 图像：`images/gallery-library/tx-p004-zanhua.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：顾建东／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 顾建东缂丝《鱼》（craft_example）
+  - 图像：`images/gallery-library/tx-p004-fish.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：顾建东／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+
+## P005
+
+- 土家织锦神龛茶桌纹被面（craft_example）
+  - 图像：`images/p005-ph106.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Tujia_brocade_woven.jpg
+  - 署名：Alexey Yakovlev
+  - 版权：CC0
+- 土家织锦“大莲花”（craft_example）
+  - 图像：`images/p005-ph107.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Big_Lotus,_Tujia_people,_China,_cotton_brocade_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04731.jpg
+  - 署名：Daderot
+  - 版权：CC0
+- 土家织锦“双龙抢宝”（craft_example）
+  - 图像：`images/p005-ph108.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Two_Dragons_scrambling_for_Treasure,_Tujia_people,_China,_cotton_brocade_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04728.jpg
+  - 署名：Daderot
+  - 版权：CC0
+- 土家织锦“凤穿牡丹”（craft_example）
+  - 图像：`images/p005-ph109.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Phoenix_in_Peony_Flowers,_Tujia_people,_China,_cotton_brocade_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04733.jpg
+  - 署名：Daderot
+  - 版权：CC0
+- 土家织锦窝窝被（craft_example）
+  - 图像：`images/gallery-library/tx-p005-wowo.webp`
+  - 出处：https://www.ihchina.cn/project_details/20816.html
+  - 署名：金萱／中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+
+## P006
+
+- 海南黎族织锦（craft_example）
+  - 图像：`images/p006-li-textiles.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Li_Textiles.jpg
+  - 署名：Popolon／海南
+  - 版权：CC BY-SA 4.0
+- 明清双凤朝阳图龙被（craft_example）
+  - 图像：`images/gallery-library/tx-p006-museum-shuangfeng.webp`
+  - 出处：https://www.hainanmuseum.org/hnbwgcms/info/3277
+  - 署名：海南省博物馆／海南省群众艺术馆藏
+  - 版权：原站版权 · 未标注开放许可
+- 明代福禄寿星图龙被（craft_example）
+  - 图像：`images/gallery-library/tx-p006-museum-fulushou.webp`
+  - 出处：https://www.hainanmuseum.org/hnbwgcms/info/3277
+  - 署名：海南省博物馆／海南省群众艺术馆藏
+  - 版权：原站版权 · 未标注开放许可
+- 刘香兰《黎族风情图》（craft_example）
+  - 图像：`images/gallery-library/tx-p006-folk.webp`
+  - 出处：https://www.ihchina.cn/Article/Index/detail?id=9455
+  - 署名：刘香兰／中国手艺网；中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 黎锦龙被《双凤朝阳》《鸾凤和鸣》（craft_example）
+  - 图像：`images/gallery-library/tx-p006-dragon-pair.webp`
+  - 出处：https://www.ihchina.cn/project_details/19079
+  - 署名：中国非遗数字博物馆／海南黎锦赴UNESCO展览报道
+  - 版权：原站版权 · 未标注开放许可
+
+## P007
+
+- 乌镇蓝印花布（craft_example）
+  - 图像：`images/p007-blue-calico.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%95%87%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83.JPG
+  - 署名：Gisling／乌镇
+  - 版权：CC BY-SA 3.0
+- 蓝印花布《凤戏牡丹》（craft_example）
+  - 图像：`images/gallery-library/tx-p007-museum-fengxi.webp`
+  - 出处：https://gmfyg.org.cn/2018/biennale/0314430120234301.html
+  - 署名：制作：吴灵姝、倪沈键；设计：吴元新、吴灵姝／中国工艺美术馆
+  - 版权：原站版权 · 未标注开放许可
+- 吴元新蓝印花布壁挂《纺织图》（craft_example）
+  - 图像：`images/gallery-library/tx-p007-cflac-fangzhitu.webp`
+  - 出处：https://www.cflac.org.cn/wywzt/2021/zydd/bh/202111/t20211126_572056.html
+  - 署名：吴元新作品／中国艺术报、中国文艺网专访，张志勇
+  - 版权：原权利人保留版权；未声明开放许可
+- 蓝印花布时尚产品（一）（craft_example）
+  - 图像：`images/gallery-library/tx-p007-cflac-fashion-a.webp`
+  - 出处：https://www.cflac.org.cn/wywzt/2021/zydd/bh/202111/t20211126_572056.html
+  - 署名：吴元新作品／中国艺术报、中国文艺网专访，张志勇
+  - 版权：原权利人保留版权；未声明开放许可
+- 蓝印花布时尚产品（二）（craft_example）
+  - 图像：`images/gallery-library/tx-p007-cflac-fashion-b.webp`
+  - 出处：https://www.cflac.org.cn/wywzt/2021/zydd/bh/202111/t20211126_572056.html
+  - 署名：吴元新作品／中国艺术报、中国文艺网专访，张志勇
+  - 版权：原权利人保留版权；未声明开放许可
+- 蓝艺创新家居（craft_example）
+  - 图像：`images/gallery-library/tx-p007-cflac-home.webp`
+  - 出处：https://www.cflac.org.cn/wywzt/2021/zydd/bh/202111/t20211126_572056.html
+  - 署名：吴元新作品／中国艺术报、中国文艺网专访，张志勇
+  - 版权：原权利人保留版权；未声明开放许可
+- 吴元新《喜相逢蓝印花布家居饰品系列》（craft_example）
+  - 图像：`images/gallery-library/tx-p007-creator-xixiangfeng.webp`
+  - 出处：https://www.thepaper.cn/newsDetail_forward_10042412
+  - 署名：吴元新／江苏省人社厅供图；本人署名原稿
+  - 版权：原权利人保留版权；未声明开放许可
+- 吴元新蓝印花布壁挂《飞天》（craft_example）
+  - 图像：`images/gallery-library/tx-p007-creator-feitian.webp`
+  - 出处：https://www.thepaper.cn/newsDetail_forward_10042412
+  - 署名：吴元新／江苏省人社厅供图；本人署名原稿
+  - 版权：原权利人保留版权；未声明开放许可
+- 吴元新《年年有余桌旗系列》（craft_example）
+  - 图像：`images/gallery-library/tx-p007-creator-niannianyouyu.webp`
+  - 出处：https://www.thepaper.cn/newsDetail_forward_10042412
+  - 署名：吴元新／江苏省人社厅供图；本人署名原稿
+  - 版权：原权利人保留版权；未声明开放许可
+- 蓝印花布花鸟纹布料（category_reference）
+  - 图像：`images/p007-ph113.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83%E8%8A%B1%E9%B8%9F%E7%BA%B9%E5%B8%83%E6%96%99.jpg
+  - 署名：三猎
+  - 版权：CC BY-SA 4.0
+- 蓝印花布双喜纹包袱布（category_reference）
+  - 图像：`images/p007-ph114.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83%E5%8F%8C%E5%96%9C%E7%BA%B9%E5%8C%85%E8%A2%B1%E5%B8%83.jpg
+  - 署名：三猎
+  - 版权：CC BY-SA 4.0
+- 蓝印花布折枝花卉纹包头布（category_reference）
+  - 图像：`images/p007-ph115.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83%E6%8A%98%E6%9E%9D%E8%8A%B1%E5%8D%89%E7%BA%B9%E5%8C%85%E5%A4%B4%E5%B8%83.jpg
+  - 署名：三猎
+  - 版权：CC BY-SA 4.0
+
+## P008
+
+- 白族扎染织物（craft_example）
+  - 图像：`images/p008-bai-tiedye.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Bai_fabric,_tie-dyed_-_Yunnan_Provincial_Museum_-_DSC02212.JPG
+  - 署名：Daderot／云南省博物馆
+  - 版权：Public domain
+- 段树坤、段银开《奔牛图》（craft_example）
+  - 图像：`images/gallery-library/tx-p008-official-benniu.webp`
+  - 出处：https://m.yunnan.cn/system/2026/05/24/034020683.shtml
+  - 署名：段树坤、段银开／光明日报（云南网转载）
+  - 版权：原站版权 · 未标注开放许可
+- 张翰敏《生机》（craft_example）
+  - 图像：`images/gallery-library/tx-p008-official-shengji.webp`
+  - 出处：https://m.yunnan.cn/system/2026/05/24/034020683.shtml
+  - 署名：张翰敏／光明日报（云南网转载）
+  - 版权：原站版权 · 未标注开放许可
+- 王倩《生的脉络》（craft_example）
+  - 图像：`images/gallery-library/tx-p008-official-maoluo.webp`
+  - 出处：https://m.yunnan.cn/system/2026/05/24/034020683.shtml
+  - 署名：王倩／光明日报（云南网转载）
+  - 版权：原站版权 · 未标注开放许可
+- 段银开《蜻蜓戏荷》（craft_example）
+  - 图像：`images/gallery-library/tx-p008-official-qingting.webp`
+  - 出处：https://m.yunnan.cn/system/2026/05/24/034020683.shtml
+  - 署名：段银开／光明日报（云南网转载）
+  - 版权：原站版权 · 未标注开放许可
+- 段银开《心朵山茶花图》（craft_example）
+  - 图像：`images/gallery-library/tx-p008-official-xinduo.webp`
+  - 出处：https://m.yunnan.cn/system/2026/05/24/034020683.shtml
+  - 署名：段银开／光明日报（云南网转载）
+  - 版权：原站版权 · 未标注开放许可
+- 唐娅《粼》（craft_example）
+  - 图像：`images/gallery-library/tx-p008-official-lin.webp`
+  - 出处：https://m.yunnan.cn/system/2026/05/24/034020683.shtml
+  - 署名：唐娅／光明日报（云南网转载）
+  - 版权：原站版权 · 未标注开放许可
+
+## P009
+
+- 贵州苗族蜡染织物展售（craft_example）
+  - 图像：`images/p009-ph116.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Miao_batik_%E8%8B%97%E6%97%8F%E8%9C%A1%E6%9F%93,_Guizhou,_2016_(52411217076).jpg
+  - 署名：JL Cogburn
+  - 版权：CC BY-SA 2.0
+- 贵州苗族蜡染长幅织物（craft_example）
+  - 图像：`images/p009-ph117.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Miao_batik_%E8%8B%97%E6%97%8F%E8%9C%A1%E6%9F%93,_Guizhou,_2016_(52411218186).jpg
+  - 署名：JL Cogburn
+  - 版权：CC BY-SA 2.0
+- 苗族蜡染节庆童裙（category_reference）
+  - 图像：`images/p009-miao-skirt.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Child%27s%20festival%20skirt%2C%20Miao%20people%2C%20Honolulu%20Museum%20of%20Art%2011138.1.JPG
+  - 署名：Hiart／檀香山艺术博物馆
+  - 版权：CC0
+- 云南省博物馆藏苗族蜡染（type_reference）
+  - 图像：`images/gallery-library/tx-p009-yunnan-museum.webp`
+  - 出处：https://artsandculture.google.com/asset/batik-of-miao-ethnic-minority/WwHKeG2sXDY0hA?hl=zh-cn
+  - 署名：云南省博物馆／Google艺术与文化
+  - 版权：原站版权 · 未标注开放许可
+- 贵州苗族蜡染龙鸟纹织物（type_reference）
+  - 图像：`images/gallery-library/tx-p009-52410712522.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Miao_batik_%E8%8B%97%E6%97%8F%E8%9C%A1%E6%9F%93%2C_Guizhou%2C_2016_(52410712522).jpg
+  - 署名：J.L. Cogburn
+  - 版权：CC BY-SA 2.0
+
+## P010
+
+- 东阳竹编《松鼠》（craft_example）
+  - 图像：`images/p010-ph118.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Dongyang_Bamboo_Weaving_Squirrel_in_Zhejiang_Provincial_Museum_2014-04.JPG
+  - 署名：猫猫的日记本
+  - 版权：CC BY-SA 4.0
+- 何福礼《九龙壁》（craft_example）
+  - 图像：`images/gallery-library/wp010-nine-dragons.webp`
+  - 出处：https://www.inzhejiang.com.cn/ZhejiangFocus/cd/202110/t20211018_23237108.shtml
+  - 署名：摄影：龚明伟／浙江国际传播中心
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 何福礼《红船》（craft_example）
+  - 图像：`images/gallery-library/wp010-red-boat.webp`
+  - 出处：https://www.ihchina.cn/project_details/22745.html
+  - 署名：何福礼／浙江非遗／中国非物质文化遗产网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 卢光华、卢丹威、卢解胜·精细仿古竹编（craft_example）
+  - 图像：`images/gallery-library/wp010-antique-basket.webp`
+  - 出处：https://www.ihchina.cn/project_details/10748
+  - 署名：卢光华、卢丹威、卢解胜／中国非物质文化遗产网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 宫廷八角食盒（craft_example）
+  - 图像：`images/gallery-library/wp010-palace-box.webp`
+  - 出处：https://www.ihchina.cn/project_details/10748
+  - 署名：卢光华、卢丹威、卢解胜／中国非物质文化遗产网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 何红兵等《大竹灯》系列（craft_example）
+  - 图像：`images/gallery-library/wp010-bamboo-lamp.webp`
+  - 出处：https://www.ihchina.cn/train_cgzs_details/16060.html
+  - 署名：何红兵、Yvonne Lauryssen、Erik Mantel／中国非物质文化遗产网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 丽水竹编器盒（category_reference）
+  - 图像：`images/p010-bamboo-basket.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Handmade%20bamboo%20basket.jpg
+  - 署名：Lishuilynn
+  - 版权：CC BY-SA 4.0
+
+## P011
+
+- 陈秀君·熊猫“粑粑纸”（craft_example）
+  - 图像：`images/gallery-library/wp011-panda.webp`
+  - 出处：https://news.sina.cn/2026-01-08/detail-inhfqtyp3828427.d.html?vt=4
+  - 署名：陈秀君／状元纸坊／封面新闻记者徐语杨
+  - 版权：版权归原作者／封面新闻，未声明开放许可
+- 状元纸坊手工生产纸张（craft_example）
+  - 图像：`images/gallery-library/wp011-zhua.webp`
+  - 出处：https://news.sina.cn/2026-01-08/detail-inhfqtyp3828427.d.html?vt=4
+  - 署名：陈秀君／状元纸坊／封面新闻记者徐语杨
+  - 版权：版权归原作者／封面新闻，未声明开放许可
+- 陈秀君·状元纸坊状元纸（craft_example）
+  - 图像：`images/gallery-library/paper011-zhuangyuan-2024.webp`
+  - 出处：https://rb.lsrbs.net/index.php?a=view&aid=29010&c=Nparticle&m=home
+  - 署名：吴枫 摄／四川日报；乐山日报转载
+  - 版权：版权归原权利人，原报声明仅供读者阅读学习研究，未声明开放许可
+
+## P012
+
+- 越竹斋·唐纸（craft_example）
+  - 图像：`images/gallery-library/wp012-tang-paper.webp`
+  - 出处：https://tidenews.com.cn/news.html?id=2498428
+  - 署名：越竹斋／潮新闻记者沈爱群
+  - 版权：版权归原作者／潮新闻，未声明开放许可
+- 越竹斋古法竹纸成品（craft_example）
+  - 图像：`images/gallery-library/paper012-yuanshu.webp`
+  - 出处：https://www.hzxcw.gov.cn/content_46650.html
+  - 署名：张之冰 摄／杭州日报
+  - 版权：版权归原权利人；公开展示，未声明开放许可
+- 越竹斋竹纸成品品种陈列（craft_example）
+  - 图像：`images/gallery-library/paper012-review-sheet-a.webp`
+  - 出处：https://tidenews.com.cn/news.html?id=2498428
+  - 署名：潮新闻记者沈爱群
+  - 版权：版权归原权利人；公开展示，未声明开放许可
+- 王小椿《松月萧寺图》（material_application）
+  - 图像：`images/gallery-library/paper012-songyue.webp`
+  - 出处：https://tidenews.com.cn/news.html?id=2498428
+  - 署名：王小椿；潮新闻记者沈爱群
+  - 版权：版权归原权利人；公开展示，未声明开放许可
+- 李明书法·越竹斋用纸（material_application）
+  - 图像：`images/gallery-library/paper012-liming.webp`
+  - 出处：https://tidenews.com.cn/news.html?id=2498428
+  - 署名：李明；潮新闻记者沈爱群
+  - 版权：版权归原权利人；公开展示，未声明开放许可
+
+## P013
+
+- 宣纸成品展陈（craft_example）
+  - 图像：`images/p013-ph123.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Xuan_Paper_(9974330385).jpg
+  - 署名：Gary Todd from Xinzheng, China
+  - 版权：CC0
+- 宣纸信笺（craft_example）
+  - 图像：`images/gallery-library/wp013-letter.webp`
+  - 出处：https://www.ihchina.cn/products.html
+  - 署名：中国非物质文化遗产网·宣纸传统制作技艺专题
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 宣纸折扇（craft_example）
+  - 图像：`images/gallery-library/wp013-fan.webp`
+  - 出处：https://www.ihchina.cn/products.html
+  - 署名：中国非物质文化遗产网·宣纸传统制作技艺专题
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 宣纸印谱（craft_example）
+  - 图像：`images/gallery-library/wp013-seal-book.webp`
+  - 出处：https://www.ihchina.cn/products.html
+  - 署名：中国非物质文化遗产网·宣纸传统制作技艺专题
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 宣纸册页（craft_example）
+  - 图像：`images/gallery-library/wp013-album.webp`
+  - 出处：https://www.ihchina.cn/products.html
+  - 署名：中国非物质文化遗产网·宣纸传统制作技艺专题
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 半手绘蜡染熟宣（craft_example）
+  - 图像：`images/gallery-library/wp013-wax.webp`
+  - 出处：https://www.ihchina.cn/products.html
+  - 署名：中国非物质文化遗产网·宣纸传统制作技艺专题
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 泥金笺（craft_example）
+  - 图像：`images/gallery-library/wp013-gold.webp`
+  - 出处：https://www.ihchina.cn/products.html
+  - 署名：中国非物质文化遗产网·宣纸传统制作技艺专题
+  - 版权：版权归原作者／来源机构，未声明开放许可
+
+## P014
+
+- 竹与兰（十竹斋，AK-MAK-656）（craft_example）
+  - 图像：`images/gallery-library/wp014-orchids.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Bamboe_en_Orchidee%D1%91n%2C_AK-MAK-656.jpg
+  - 署名：Rijksmuseum
+  - 版权：CC0 1.0
+- 花瓶与水盂笺纸（十竹斋）（craft_example）
+  - 图像：`images/gallery-library/wp014-vessels.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Briefpapier_met_bloemvaasje_en_waterpot%2C_RP-P-1959-275-D(1).jpg
+  - 署名：Rijksmuseum
+  - 版权：CC0 1.0
+- 《十竹斋书画谱》彩色木版画页（category_reference）
+  - 图像：`images/p014-ten-bamboo.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Page_from_the_Ten_Bamboo_Studio_Manual_of_Painting_and_Calligraphy_DP-26871-001.jpg
+  - 署名：胡正言等／大都会艺术博物馆
+  - 版权：Public domain
+- 十竹斋五色笺谱册（category_reference）
+  - 图像：`images/p014-ph124.png`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E7%89%88%E6%B0%B4%E5%8D%B0%E5%8D%81%E7%AB%B9%E6%96%8B%E4%BA%94%E8%89%B2%E7%AC%BA%E8%B0%B1%E5%86%8C134.png
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：Public domain
+- 十竹斋书画谱画页之一（category_reference）
+  - 图像：`images/p014-ph125.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Page_from_Shi_Zhu_Zhai_MET_LC-CP127_001.jpg
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：CC0
+- 十竹斋书画谱画页之二（category_reference）
+  - 图像：`images/p014-ph126.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Page_from_Shi_Zhu_Zhai_MET_LC-CP72_001.jpg
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：CC0
+
+## P015
+
+- 扬州广陵古籍刻印社《盛唐飞天》（craft_example）
+  - 图像：`images/gallery-library/paper015-flying-apsara.webp`
+  - 出处：https://www.ihchina.cn/tuji_details/20249.html
+  - 署名：扬州广陵古籍刻印社；顾孝慈 摄
+  - 版权：原权利人保留版权，未声明开放许可
+- 中国木版印刷作品（category_reference）
+  - 图像：`images/p015-woodblock-print.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Chinese%20woodblock%20print%20-%20MET%20CP%20404%20%28cropped%29.jpg
+  - 署名：大都会艺术博物馆
+  - 版权：CC0
+- 《萝轩变古笺谱》对页（category_reference）
+  - 图像：`images/p015-ph128.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Double_page_from_the_%22Old_Letterpapers_from_the_Wisteria_Studio%22.jpg
+  - 署名：Wu Faxiang
+  - 版权：Public domain
+- 唐代成都卞家印卖陀罗尼经咒（type_reference）
+  - 图像：`images/gallery-library/print015-tuoluoni.webp`
+  - 出处：https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33179.shtml
+  - 署名：中国国家博物馆；梁丰《文物里的古代中国》中册
+  - 版权：中国国家博物馆及原权利人保留版权；未声明开放许可
+- 程氏墨苑·天姥对庭图（type_reference）
+  - 图像：`images/gallery-library/print015-chengshi.webp`
+  - 出处：https://www.nlc.cn/pcab/zlyj/zlyj_djsh/20190118_175403.shtml
+  - 署名：国家图书馆／国家古籍保护中心；李致忠撰文
+  - 版权：版权归国家图书馆及原权利人；未声明开放许可
+
+## P016
+
+- 邵梅罕剪纸作品（craft_example）
+  - 图像：`images/gallery-library/wp016-shao.webp`
+  - 出处：https://www.ihchina.cn/tuji_details/20245.html
+  - 署名：邵梅罕／德宏州文化和旅游局供图／中国非物质文化遗产网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 德宏傣族赕佛用品（craft_example）
+  - 图像：`images/gallery-library/wp016-offerings.webp`
+  - 出处：https://www.ihchina.cn/tuji_details/20245.html
+  - 署名：德宏州文化和旅游局供图／中国非物质文化遗产网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 傣族剪纸《忠于信仰》（craft_example）
+  - 图像：`images/gallery-library/wp016-faith.webp`
+  - 出处：https://www.yncaw.gov.cn/html/2023/xxbwzxjsj_1220/115729.html
+  - 署名：德宏州中级人民法院／云南高院／云南长安网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 傣族剪纸《恪尽职守》（craft_example）
+  - 图像：`images/gallery-library/wp016-duty.webp`
+  - 出处：https://www.yncaw.gov.cn/html/2023/xxbwzxjsj_1220/115729.html
+  - 署名：德宏州中级人民法院／云南高院／云南长安网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 傣族剪纸《公道正派》（craft_example）
+  - 图像：`images/gallery-library/wp016-justice.webp`
+  - 出处：https://www.yncaw.gov.cn/html/2023/xxbwzxjsj_1220/115729.html
+  - 署名：德宏州中级人民法院／云南高院／云南长安网
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 百福剪纸（category_reference）
+  - 图像：`images/p016-papercut.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:100%20Fu%20%28a%20papercut%29.JPG
+  - 署名：Pbwelch
+  - 版权：CC BY-SA 3.0
+
+## P017
+
+- 横店站东阳木雕作品（craft_example）
+  - 图像：`images/p017-ph129.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Hengdian_Railway_Station_Woodcarvings_Art_on_the_1st_Floor_in_Zhejiang_20250914.jpg
+  - 署名：4084470 0.smil
+  - 版权：CC BY 4.0
+- 陆光正《春天放歌》（craft_example）
+  - 图像：`images/gallery-library/wp017-lu-01.webp`
+  - 出处：https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32514.shtml
+  - 署名：陆光正／中国国家博物馆
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 陆光正《航归》（craft_example）
+  - 图像：`images/gallery-library/wp017-lu-02.webp`
+  - 出处：https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32514.shtml
+  - 署名：陆光正／中国国家博物馆
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 陆光正《孔雀玉兰》（craft_example）
+  - 图像：`images/gallery-library/wp017-lu-03.webp`
+  - 出处：https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32514.shtml
+  - 署名：陆光正／中国国家博物馆
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 陆光正《三英战吕布》（craft_example）
+  - 图像：`images/gallery-library/wp017-lu-04.webp`
+  - 出处：https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32514.shtml
+  - 署名：陆光正／中国国家博物馆
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 陆光正《松鹤同春》（craft_example）
+  - 图像：`images/gallery-library/wp017-lu-06.webp`
+  - 出处：https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32514.shtml
+  - 署名：陆光正／中国国家博物馆
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 陆光正《云龙花瓶》（craft_example）
+  - 图像：`images/gallery-library/wp017-lu-09.webp`
+  - 出处：https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32514.shtml
+  - 署名：陆光正／中国国家博物馆
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 徽州木雕三国人物梁柁（type_reference）
+  - 图像：`images/p018-ph131.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%9B%BD%E4%BA%BA%E7%89%A9%E6%A2%81%E6%9F%81AM.jpg
+  - 署名：白色瑰宝
+  - 版权：CC BY-SA 4.0
+- 宝墨园木雕屏风（同类参照）（type_reference）
+  - 图像：`images/gallery-works/g017-screen.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Carved_Wood_Screen_(3621162636).jpg
+  - 署名：Can Pac Swire
+  - 版权：CC BY-SA 2.0
+
+## P018
+
+- 徽州木雕三国人物梁柁（craft_example）
+  - 图像：`images/p018-ph131.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%9B%BD%E4%BA%BA%E7%89%A9%E6%A2%81%E6%9F%81AM.jpg
+  - 署名：白色瑰宝
+  - 版权：CC BY-SA 4.0
+- 徽州砖雕《游春图》门罩（craft_example）
+  - 图像：`images/p018-ph132.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%B8%B8%E6%98%A5%E5%9B%BE%E4%BA%BA%E7%89%A9%E9%97%A8%E7%BD%A9%E7%A0%96%E9%9B%95AM.jpg
+  - 署名：白色瑰宝
+  - 版权：CC BY-SA 4.0
+- 徽州石雕《天禄献瑞》华板（craft_example）
+  - 图像：`images/p018-ph133.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E9%9B%95%E5%A4%A9%E7%A6%84%E7%8C%AE%E7%91%9E%E5%8D%8E%E6%9D%BFAM.jpg
+  - 署名：白色瑰宝
+  - 版权：CC BY-SA 4.0
+- 清·徽州百子图砖雕（craft_example）
+  - 图像：`images/gallery-library/wp018-children.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E7%99%BE%E5%AD%90%E5%9B%BE%E7%A0%96%E9%9B%95AM.jpg
+  - 署名：白色瑰宝／安徽博物院
+  - 版权：CC BY-SA 4.0
+- 黟县徽州木雕构件（craft_example）
+  - 图像：`images/gallery-library/wp018-yixian-wood.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E5%BE%BD%E5%B7%9E%E6%9C%A8%E9%9B%95.JPG
+  - 署名：Yuguang97
+  - 版权：CC BY-SA 3.0
+
+## P019
+
+- 小叶紫檀有束腰雕龙纹大罗汉床（craft_example）
+  - 图像：`images/gallery-library/wp019-dragon-bed.webp`
+  - 出处：https://lsc1862.com/Long/news/2022/0902/275.html
+  - 署名：刘更生／北京市龙顺成中式家具有限公司
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 紫檀嵌珐琅职贡图罗汉床（craft_example）
+  - 图像：`images/gallery-library/wp019-enamel-bed.webp`
+  - 出处：https://lsc1862.com/Long/news/2022/0902/275.html
+  - 署名：刘更生／北京市龙顺成中式家具有限公司
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 紫檀嵌珐琅夔龙纹翘头案（craft_example）
+  - 图像：`images/gallery-library/wp019-enamel-table.webp`
+  - 出处：https://lsc1862.com/Long/news/2022/0902/275.html
+  - 署名：刘更生／北京市龙顺成中式家具有限公司
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 耕织图罗汉床（craft_example）
+  - 图像：`images/gallery-library/wp019-farming-bed.webp`
+  - 出处：https://lsc1862.com/Long/news/2022/0902/275.html
+  - 署名：刘更生／北京市龙顺成中式家具有限公司
+  - 版权：版权归原作者／来源机构，未声明开放许可
+- 明代黄花梨桌椅（category_reference）
+  - 图像：`images/p019-ming-furniture.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Ming%20dynasty%20table%20and%20chairs%2C%20V%26A%20London%2002.jpg
+  - 署名：14GTR／维多利亚与艾尔伯特博物馆
+  - 版权：CC0
+
+## P020
+
+- 广州外销纹章屏风（craft_example）
+  - 图像：`images/p020-ph134.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Armorial_screen.jpg
+  - 署名：Peabody Essex Museum
+  - 版权：CC BY 3.0
+- 广州黄花梨靠背椅，约1740年（craft_example）
+  - 图像：`images/gallery-library/wp020-chair.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Side_chair%2C_Guangzhou%2C_China%2C_c._1740%2C_Asian_rosewood_(huanghuali)%2C_replaced_silk_brocade_-_Peabody_Essex_Museum_-_DSC07298.jpg
+  - 署名：Daderot／Peabody Essex Museum
+  - 版权：CC0 1.0
+- 广州黄花梨书桌，约1730年（craft_example）
+  - 图像：`images/gallery-library/wp020-desk.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Desk_on_stand%2C_Guangzhou%2C_China%2C_c._1730%2C_Asian_hardwood_(huanghuali)_and_paktong_(alloy_of_copper%2C_nickel%2C_zinc)_-_Peabody_Essex_Museum_-_DSC07320.jpg
+  - 署名：Daderot／Peabody Essex Museum
+  - 版权：CC0 1.0
+- 广式五扇花鸟屏风（category_reference）
+  - 图像：`images/p020-ph135.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Five-panel_screen_with_phoenixes_and_birds_in_landscape,_China,_probably_Guangzhou,_Qianlong_period,_probably_1775_AD_or_before,_cloisonne,_gilding,_zitan_and_nan_wood_-_Peabody_Essex_Museum_-_DSC07952.jpg
+  - 署名：Daderot
+  - 版权：Public domain
+- 广州梳妆台，约1730年（type_reference）
+  - 图像：`images/gallery-library/wp020-dressing.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Dressing_table,_Guangzhou,_China,_c._1730,_enamel,_wood,_lacquer,_glass,_metal,_view_1_-_Peabody_Essex_Museum_-_DSC07321.jpg
+  - 署名：Daderot／Peabody Essex Museum
+  - 版权：CC0 1.0
+
+## P021
+
+- 明·黄花梨画案（大都会博物馆）（craft_example）
+  - 图像：`images/gallery-library/wp021-painting-table.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E9%BB%83%E8%8A%B1%E6%A2%A8_%E7%95%AB%E6%A1%88-Painting_table_MET_DT4046.jpg
+  - 署名：The Metropolitan Museum of Art
+  - 版权：CC0 1.0
+- 黄花梨官帽椅（大都会博物馆）（craft_example）
+  - 图像：`images/gallery-library/wp021-yokeback.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E9%BB%83%E8%8A%B1%E6%A2%A8%E5%AE%98%E5%B8%BD%E6%A4%85-Yokeback_Armchair_MET_1997_92_O2_sf.jpg
+  - 署名：The Metropolitan Museum of Art
+  - 版权：CC0 1.0
+- 明·黄花梨藤面榻（檀香山艺术博物馆）（craft_example）
+  - 图像：`images/gallery-library/wp021-daybed.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Daybed%2C_Ming_dynasty%2C_late_16th_century%2C_Honolulu_Museum_of_Art.jpg
+  - 署名：Wmpearl／Honolulu Museum of Art
+  - 版权：CC0 1.0
+- 明代翘头案（category_reference）
+  - 图像：`images/p021-ph136.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Clevelandart_1955.42.jpg
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：CC0
+
+## P022
+
+- 佛光寺东大殿檐下木构（craft_example）
+  - 图像：`images/gallery-works/g022-foguang.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Foguang_Temple_5.JPG
+  - 署名：Angus Cepka
+  - 版权：CC BY-SA 2.5
+- 佛宫寺释迦塔转角铺作（craft_example）
+  - 图像：`images/gallery-works/g022-fogong.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Fogong_temple_corner_dougong.JPG
+  - 署名：Gisling
+  - 版权：CC BY 3.0
+- 南禅寺大殿斗拱（craft_example）
+  - 图像：`images/gallery-library/wp022-nanchan.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Wutai_Nanchan_Si_2013.08.28_13-34-29.jpg
+  - 署名：Zhangzhugang
+  - 版权：CC BY-SA 3.0
+- 华严寺大雄宝殿前檐斗拱（craft_example）
+  - 图像：`images/gallery-library/wp022-huayan.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Datong_Huayan_Si_2013.08.29_08-37-36.jpg
+  - 署名：Zhangzhugang
+  - 版权：CC BY-SA 3.0
+- 镇国寺万佛殿木构（craft_example）
+  - 图像：`images/gallery-library/wp022-zhenguo.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Pingyao_Zhenguo_Si_2013.08.26_15-42-55.jpg
+  - 署名：Zhangzhugang
+  - 版权：CC BY-SA 3.0
+- 隆兴寺摩尼殿内转角斗拱（type_reference）
+  - 图像：`images/p022-dougong.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Inner_Corner_Dougong_in_Mani_Hall.jpg
+  - 署名：Qian Liu／河北正定隆兴寺
+  - 版权：CC BY-SA 4.0
+
+## P023
+
+- 宜兴紫砂茶壶（craft_example）
+  - 图像：`images/p023-yixing-teapot.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Yixing%20ware%20teapot%20and%20Lapsang%20tea.jpg
+  - 署名：Markus Kniebes
+  - 版权：CC0
+- 宜兴紫砂茶壶馆藏实例（craft_example）
+  - 图像：`images/p023-ph137.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Ceramic_stoneware_teapot_produced_with_Yixing_clay_before_1923_CE_Jiangsu_Province_China.jpg
+  - 署名：Mary Harrsch
+  - 版权：CC BY-SA 4.0
+- 十八世纪宜兴茶壶（craft_example）
+  - 图像：`images/p023-ph138.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Gotha_Teekanne_Yixing_18.Jh-6930.jpg
+  - 署名：GodeNehler
+  - 版权：CC BY-SA 4.0
+- 范泽锋《禅墩·绽妍》紫砂壶（craft_example）
+  - 图像：`images/gallery-library/V-P023-ADD-0.webp`
+  - 出处：https://www.ihchina.cn/project_details/18873
+  - 署名：范泽锋（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+- 蒋琰滨《鱼尾瓶》（craft_example）
+  - 图像：`images/gallery-library/V-P023-ADD-1.webp`
+  - 出处：https://www.ihchina.cn/project_details/18873
+  - 署名：蒋琰滨（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+
+## P024
+
+- 元代景德镇青花瓷瓶（craft_example）
+  - 图像：`images/p024-jingdezhen-vase.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Yuan%20Underglaze%20Blue%20Jingdezhen%20Porcelain%20Vase.jpg
+  - 署名：Gary Todd／上海博物馆
+  - 版权：CC0
+- 景德镇青花纹章罐（craft_example）
+  - 图像：`images/p024-ph139.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Jar_with_Augustinian_Emblem,_Porcelaine_China,_Jingdezhen_a.1590-1640,_Asian_Civilisations_Museum,_Singapore.jpg
+  - 署名：Adoc
+  - 版权：CC0
+- 明代景德镇瓷器（craft_example）
+  - 图像：`images/p024-ph140.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Ming_Jingdezhen_Porcelain,_Mid_15th_Century_06.jpg
+  - 署名：Gary Lee Todd, Ph.D.
+  - 版权：CC0
+- 孙立新景德镇青花瓷《四君子茶叶罐》（craft_example）
+  - 图像：`images/gallery-library/V-P024-ADD-0.webp`
+  - 出处：https://www.ihchina.cn/tuji_details/18988.html
+  - 署名：孙立新（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+- 李雪景德镇青花瓷《蓝调池塘》（局部）（craft_example）
+  - 图像：`images/gallery-library/V-P024-ADD-1.webp`
+  - 出处：https://www.ihchina.cn/tuji_details/18988.html
+  - 署名：李雪（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+
+## P025
+
+- 龙泉窑青釉琮式瓶（craft_example）
+  - 图像：`images/p025-longquan.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Celadon_cong-shaped_vase.jpg
+  - 署名：Zhangzhugang／上海博物馆
+  - 版权：CC BY-SA 3.0
+- 吉美博物馆藏龙泉青瓷（craft_example）
+  - 图像：`images/p025-ph142.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Gr%C3%A8s_chinois_Guimet.jpg
+  - 署名：Vassil
+  - 版权：Public domain
+- 宋代龙泉青瓷罐（craft_example）
+  - 图像：`images/p025-ph143.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%8B%B1%E5%8D%9A%E7%89%A9%E9%A6%86%E8%97%8F%E5%AE%8B%E4%BB%A3%E9%BE%99%E6%B3%89%E9%9D%92%E7%93%B7%E7%BD%90.jpg
+  - 署名：Cie tsy-yin
+  - 版权：CC BY 4.0
+- 元代龙泉青瓷如意大吉瓶（craft_example）
+  - 图像：`images/p025-ph144.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E5%85%83%E9%BE%99%E6%B3%89%E7%AA%91%E9%9D%92%E7%93%B7%E5%B8%A6%E5%BA%A7%E5%A6%82%E6%84%8F%E5%A4%A7%E5%90%89%E7%93%B6_%EF%BC%88%E9%9D%92%E7%94%B0%E5%8E%BF%E6%96%87%E5%8C%96%E9%A6%86%E8%97%8F%EF%BC%89.jpg
+  - 署名：Cie tsy-yin
+  - 版权：CC BY 4.0
+- 夏侯文《荷花鲤鱼大罐》（craft_example）
+  - 图像：`images/gallery-library/V-P025-IH-50.webp`
+  - 出处：https://www.ihchina.cn/project_details/10224.html
+  - 署名：夏侯文；中国工艺美术馆/中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+
+## P026
+
+- 德化白瓷八卦纹瓶（craft_example）
+  - 图像：`images/p026-ph145.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Pair_of_vases_(AM_1941.137-16).jpg
+  - 署名：Auckland Museum（藏品 1941.137）
+  - 版权：CC BY 4.0
+- 明代德化白釉观音立像（craft_example）
+  - 图像：`images/gallery-works/g026-standing-guanyin.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BB%A3%E5%BE%B7%E5%8C%96%E7%AA%91%E7%99%BD%E9%87%89%E8%A7%82%E9%9F%B3%E7%AB%8B%E5%83%8F.jpg
+  - 署名：向史公哲曰／福建博物院藏品
+  - 版权：CC BY-SA 4.0
+- 何朝宗款德化白釉观音立像（craft_example）
+  - 图像：`images/gallery-works/g026-he-chaozong.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BB%A3%E5%BE%B7%E5%8C%96%E7%AA%91%E4%BD%95%E6%9C%9D%E5%AE%97%E6%AC%BE%E7%99%BD%E9%87%89%E8%A7%82%E9%9F%B3%E7%AB%8B%E5%83%8F.jpg
+  - 署名：向史公哲曰／上海博物馆藏品
+  - 版权：CC BY-SA 4.0
+- 明代德化窑白釉达摩坐像（craft_example）
+  - 图像：`images/gallery-library/V-P026-IH-51.webp`
+  - 出处：https://www.ihchina.cn/news2_details/21428.html
+  - 署名：福建博物院
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+
+## P027
+
+- 宋代建窑茶盏（craft_example）
+  - 图像：`images/p027-jian-bowl.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Tea%20bowl%2C%20Song%20dynasty%2C%20Jian%20ware%2C%20Honolulu%20Museum%20of%20Art%20415.jpg
+  - 署名：Hiart／檀香山艺术博物馆
+  - 版权：CC0
+- 建窑黑釉茶盏之一（craft_example）
+  - 图像：`images/p027-ph146.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Unknown_artist_-_Tea_Bowl,_Jian_ware_-_1942.127_-_Cleveland_Museum_of_Art.jpg
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：CC0
+- 建窑黑釉茶盏之二（craft_example）
+  - 图像：`images/p027-ph147.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:China,_near_Shui_ch%27i,_Song_dynasty_-_Tea_Bowl-_Jian_ware_-_1942.136_-_Cleveland_Museum_of_Art.jpg
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：CC0
+- 建窑兔毫纹茶盏（craft_example）
+  - 图像：`images/p027-ph148.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Bowl_with_%22hare%27_s_fur%22_striations_on_a_black_ground.jpg
+  - 署名：anonymous
+  - 版权：CC BY 4.0
+- 孙建兴兔毫建盏（craft_example）
+  - 图像：`images/gallery-library/V-P027-IH-50.webp`
+  - 出处：https://www.ihchina.cn/project_details/10224.html
+  - 署名：孙建兴；中国工艺美术馆/中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+- 孙建兴《国礼油滴茶碗》（craft_example）
+  - 图像：`images/gallery-library/V-P027-ADD-1.webp`
+  - 出处：https://www.ihchina.cn/project_details/26373.html
+  - 署名：孙建兴（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+- 孙建兴《曜变天目茶碗》（craft_example）
+  - 图像：`images/gallery-library/V-P027-ADD-2.webp`
+  - 出处：https://www.ihchina.cn/project_details/26373.html
+  - 署名：孙建兴（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+
+## P028
+
+- 寿山石雕印章（craft_example）
+  - 图像：`images/p028-shoushan-seal.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%B1%B1%E5%AD%90%E5%BD%A2%E5%A6%82%E5%8D%97%E5%B1%B1%E4%B9%8B%E5%AF%BF%E5%AF%BF%E5%B1%B1%E7%9F%B3%E7%AB%A009536.jpg
+  - 署名：Augusthaiho
+  - 版权：CC BY-SA 4.0
+- 寿山石雕《春回大地》（craft_example）
+  - 图像：`images/p028-ph149.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Chunhuidadi.JPG
+  - 署名：用心阁
+  - 版权：CC BY-SA 4.0
+- 清代八仙上寿图田黄印（craft_example）
+  - 图像：`images/p028-ph150.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%B5%AE%E9%9B%95%E5%85%AB%E4%BB%99%E4%B8%8A%E5%AF%BF%E5%9B%BE%E5%AF%BF%E5%B1%B1%E7%9F%B3%E5%8D%B005498.jpg
+  - 署名：Augusthaiho
+  - 版权：CC BY-SA 4.0
+- 阮章霖《蛟洋文昌阁》寿山石摆件（craft_example）
+  - 图像：`images/gallery-library/V-P028-IH-51.webp`
+  - 出处：https://www.ihchina.cn/news2_details/21428.html
+  - 署名：阮章霖；福建博物院藏
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+
+## P029
+
+- 青田石雕《明月有情邀家园》（craft_example）
+  - 图像：`images/p029-qingtian-stone.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E9%9D%92%E7%94%B0%E7%9F%B3%E9%9B%95%E3%80%8A%E6%98%8E%E6%9C%88%E6%9C%89%E6%83%85%E9%82%80%E5%AE%B6%E5%9B%AD%E3%80%8B---_%E5%A4%8F%E7%A6%8F%E4%BB%81%E4%BD%9C%E5%93%81%EF%BC%8C2006.jpg
+  - 署名：夏福仁作／Zicheng zic 摄
+  - 版权：CC BY 4.0
+- 青田石雕《梁祝》（craft_example）
+  - 图像：`images/p029-ph151.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E9%9D%92%E7%94%B0%E7%9F%B3%E9%9B%95%E3%80%8A%E6%A2%81%E7%A5%9D%E3%80%8B-_%E6%9D%A8%E6%A5%9A%E7%85%A7.jpg
+  - 署名：Zicheng zic
+  - 版权：CC BY 4.0
+- 青田石雕《三勿猴》（craft_example）
+  - 图像：`images/p029-ph152.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E9%9D%92%E7%94%B0%E7%9F%B3%E9%9B%95%E3%80%8A%E4%B8%89%E5%8B%BF%E7%8C%B4%E3%80%8B%EF%BC%8C%E9%99%88%E7%BB%8F%E5%B9%B3%EF%BC%8C1999%E5%B9%B4.jpg
+  - 署名：Cie tsy-yin
+  - 版权：CC BY 4.0
+- 青田石雕《球瓶》（craft_example）
+  - 图像：`images/p029-ph153.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E9%9D%92%E7%94%B0%E7%9F%B3%E9%9B%95%E3%80%8A%E7%90%83%E7%93%B6%E3%80%8B%EF%BC%8C1980%E5%B9%B4%EF%BC%8C%E6%9C%B1%E6%8C%AF%E8%89%AF.jpg
+  - 署名：Cie tsy-yin
+  - 版权：CC BY 4.0
+- 牛克思《春风又绿江南岸》（craft_example）
+  - 图像：`images/gallery-library/V-P029-ADD-0.webp`
+  - 出处：https://www.ihchina.cn/project_details/10752.html
+  - 署名：牛克思（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+- 牛克思《玉兰花》（craft_example）
+  - 图像：`images/gallery-library/V-P029-ADD-1.webp`
+  - 出处：https://www.ihchina.cn/project_details/10752.html
+  - 署名：牛克思（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+
+## P030
+
+- 宋世义《宝玉神游太虚幻境》（craft_example）
+  - 图像：`images/gallery-library/V-P030-IH-50.webp`
+  - 出处：https://www.ihchina.cn/project_details/10224.html
+  - 署名：宋世义；中国工艺美术馆/中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+- 柳朝国和田玉籽料《簋》（craft_example）
+  - 图像：`images/gallery-library/V-P030-IH-51.webp`
+  - 出处：https://www.ihchina.cn/project_details/10224.html
+  - 署名：柳朝国；中国工艺美术馆/中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+- 白玉云蝠纹笔洗（type_reference）
+  - 图像：`images/p030-jade-washer.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:White_jade_brush_washer.JPG
+  - 署名：Shizhao／首都博物馆
+  - 版权：CC0
+- 清代玉雕盖瓶（同类参照）（type_reference）
+  - 图像：`images/gallery-works/g030-covered-jade.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:MET_183832.jpg
+  - 署名：大都会艺术博物馆，65.86.89a,b
+  - 版权：CC0
+- 玉雕荷叶式花插（同类参照）（type_reference）
+  - 图像：`images/gallery-works/g030-jade-vase.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:MET_32739.jpg
+  - 署名：大都会艺术博物馆，02.18.337
+  - 版权：CC0
+
+## P031
+
+- 北京景泰蓝花瓶（craft_example）
+  - 图像：`images/p031-cloisonne.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Beijing_Cloisonne_Vase_(10563476524).jpg
+  - 署名：Gary Todd
+  - 版权：CC0
+- 景泰蓝印泥盒（craft_example）
+  - 图像：`images/p031-ph156.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Jingtailan_yinnihe.JPG
+  - 署名：The original uploader was 用心阁 at Chinese Wikipedia.
+  - 版权：CC BY-SA 3.0
+- 1963年景泰蓝香炉（craft_example）
+  - 图像：`images/p031-ph157.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:1963-03_1963%E5%B9%B4_%E6%99%AF%E6%B3%B0%E8%93%9D%E9%A6%99%E7%82%89.jpg
+  - 署名：《人民画报》
+  - 版权：Public domain
+- 张同禄景泰蓝《太平有象》（craft_example）
+  - 图像：`images/gallery-library/V-P031-IH-31.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：张同禄（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 张同禄景泰蓝《鸟杯》（craft_example）
+  - 图像：`images/gallery-library/V-P031-IH-32.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：张同禄（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 张同禄景泰蓝《龙腾虎跃》（craft_example）
+  - 图像：`images/gallery-library/V-P031-IH-33.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：张同禄（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+
+## P032
+
+- 京东工艺品《安居红叶》（craft_example）
+  - 图像：`images/gallery-library/V-P032-JD-ANJU.webp`
+  - 出处：https://www.sohu.com/a/219041647_809097
+  - 署名：京东工艺品有限公司／河北省文化产业协会官方账号
+  - 版权：原权利人保留版权；协会官方账号公开展示，未声明开放许可
+- 京东工艺品《凤舞天骄·百鸟瓶》（craft_example）
+  - 图像：`images/gallery-library/V-P032-JD-FENGWU.webp`
+  - 出处：https://www.sohu.com/a/219041647_809097
+  - 署名：京东工艺品有限公司／河北省文化产业协会官方账号
+  - 版权：原权利人保留版权；协会官方账号公开展示，未声明开放许可
+- 京东工艺品《喜事连连》（craft_example）
+  - 图像：`images/gallery-library/V-P032-JD-XISHI.webp`
+  - 出处：https://www.sohu.com/a/219041647_809097
+  - 署名：京东工艺品有限公司／河北省文化产业协会官方账号
+  - 版权：原权利人保留版权；协会官方账号公开展示，未声明开放许可
+- 京东工艺品《祥瑞中华·福禄尊》（craft_example）
+  - 图像：`images/gallery-library/V-P032-JD-FULU.webp`
+  - 出处：https://www.sohu.com/a/219041647_809097
+  - 署名：京东工艺品有限公司／河北省文化产业协会官方账号
+  - 版权：原权利人保留版权；协会官方账号公开展示，未声明开放许可
+- 京东工艺品《长城英雄尊》（craft_example）
+  - 图像：`images/gallery-library/V-P032-JD-CHANGCHENG.webp`
+  - 出处：https://www.sohu.com/a/219041647_809097
+  - 署名：京东工艺品有限公司／河北省文化产业协会官方账号
+  - 版权：原权利人保留版权；协会官方账号公开展示，未声明开放许可
+- 京东工艺品《多穆壶》（craft_example）
+  - 图像：`images/gallery-library/V-P032-JD-DUOMU.webp`
+  - 出处：https://www.sohu.com/a/219041647_809097
+  - 署名：京东工艺品有限公司／河北省文化产业协会官方账号
+  - 版权：原权利人保留版权；协会官方账号公开展示，未声明开放许可
+- 清代掐丝珐琅狮形器（category_reference）
+  - 图像：`images/p032-ph158.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Guardian_Lion_Cloisonne_17th_century_CE_Qing_Dynasty_possibly_from_Beijing_China_Penn_Museum.jpg
+  - 署名：Mary Harrsch
+  - 版权：CC BY-SA 4.0
+- 掐丝珐琅花卉纹墨水器（category_reference）
+  - 图像：`images/p032-ph159.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Inkpot_(AM_1932.233-2).jpg
+  - 署名：Unknown authorUnknown author
+  - 版权：CC BY 4.0
+- 清代铜胎掐丝珐琅盖盒（同类参照）（type_reference）
+  - 图像：`images/gallery-library/V-P032-WALTERS-BOX.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Chinese_-_Covered_Box_-_Walters_44543.jpg
+  - 署名：Walters Art Museum
+  - 版权：CC BY-SA 3.0
+- 掐丝珐琅菩萨龛（同类参照）（type_reference）
+  - 图像：`images/gallery-library/V-P032-BODHISATTVA-SHRINE.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Shrine_with_an_Image_of_a_Bodhisattva.jpg
+  - 署名：Brooklyn Museum
+  - 版权：No known copyright restrictions
+- 清代掐丝珐琅盘（同类参照）（type_reference）
+  - 图像：`images/gallery-library/V-P032-EDINBURGH-DISH.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Cloisonneqing.jpg
+  - 署名：pschemp
+  - 版权：CC BY-SA 3.0
+
+## P033
+
+- 白静宜花丝镶嵌《白石和合》（craft_example）
+  - 图像：`images/gallery-library/V-P033-IH-32.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：白静宜（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 白静宜花丝镶嵌《皇室经典》（craft_example）
+  - 图像：`images/gallery-library/V-P033-IH-33.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：白静宜（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 白静宜花丝镶嵌《祖国颂》（craft_example）
+  - 图像：`images/gallery-library/V-P033-IH-34.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：白静宜（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 广州金丝细工手镯（category_reference）
+  - 图像：`images/p033-ph160.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Bracelet_presented_to_merchant_Joseph_Coolidge%27s_wife,_Guangzhou,_China,_c._1840_AD,_gold_filigree_-_Peabody_Essex_Museum_-_Salem,_MA_-_DSC05263.jpg
+  - 署名：Daderot
+  - 版权：Public domain
+- 清代镀金银丝烧蓝盒（category_reference）
+  - 图像：`images/p033-ph161.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:20241025_Gilded_Silver-Filigree_Case_with_Enamel_Design,_Qing_Dynasty.jpg
+  - 署名：Windmemories
+  - 版权：CC BY-SA 4.0
+- 中国馆金丝细工作品（category_reference）
+  - 图像：`images/p033-ph162.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:People%27s_Republic_of_China_Exhibit-_Gold_Filigree.jpg
+  - 署名：Gary Lee Todd, Ph.D.
+  - 版权：CC0
+
+## P034
+
+- 李建军花丝镶嵌《辟邪》（craft_example）
+  - 图像：`images/gallery-library/V-P034-IH-33.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：李建军（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 李建军花丝镶嵌《龙凤大元宝》（craft_example）
+  - 图像：`images/gallery-library/V-P034-IH-34.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：李建军（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 申世海金银摆件《弥勒佛》（craft_example）
+  - 图像：`images/gallery-library/V-P034-IH-35.webp`
+  - 出处：https://www.ihchina.cn/project_details/10749
+  - 署名：申世海（作品）；中国非物质文化遗产网（图源）
+  - 版权：原作者保留版权；官方公开展示，未标注开放许可
+- 唐代银簪（category_reference）
+  - 图像：`images/p034-silver-hairpins.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Tang%20Silver%20Hairpins%20%2814254856355%29.jpg
+  - 署名：Gary Todd／洛阳博物馆
+  - 版权：CC0
+- 北魏银碗（category_reference）
+  - 图像：`images/p034-ph163.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Northern_Wei_Silver_Bowl_(10101029826).jpg
+  - 署名：Gary Todd from Xinzheng, China
+  - 版权：CC0
+- 宋代银盘（category_reference）
+  - 图像：`images/p034-ph164.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Song_Silver_Dish_(9834069826).jpg
+  - 署名：Gary Todd from Xinzheng, China
+  - 版权：CC0
+- 唐代银杯（国家博物馆藏）（type_reference）
+  - 图像：`images/gallery-library/V-P034-SILVER-CUP.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:Tang_Silver_Cup_(9833559003).jpg
+  - 署名：Gary Todd
+  - 版权：CC0 1.0
+
+## P035
+
+- 拉孜藏刀（文旅日喀则记录）（craft_example）
+  - 图像：`images/gallery-library/V-P035-ADD-0.webp`
+  - 出处：https://wlt.xizang.gov.cn/xccx/lytg/202507/t20250728_492052.html
+  - 署名：文旅日喀则；西藏自治区文化和旅游厅
+  - 版权：原权利人保留版权；官方公开展示，未标注开放许可
+- 西藏博物馆收藏的藏刀（craft_example）
+  - 图像：`images/gallery-library/V-P035-ADD-1.webp`
+  - 出处：https://wlt.xizang.gov.cn/xccx/lytg/202507/t20250728_492052.html
+  - 署名：格桑伦珠（摄影）；西藏自治区文化和旅游厅
+  - 版权：原权利人保留版权；官方公开展示，未标注开放许可
+- 藏式刀具、刀鞘与佩带（type_reference）
+  - 图像：`images/p035-tibetan-knife.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Knife_with_Sheath,_Belt_and_Chopsticks_MET_36.25.1007a-d_001july2014.jpg
+  - 署名：大都会艺术博物馆
+  - 版权：CC0
+- 藏式佩鞘短刀与腰带（十九世纪）（type_reference）
+  - 图像：`images/gallery-works/g035-dagger.webp`
+  - 出处：https://www.metmuseum.org/art/collection/search/26919
+  - 署名：大都会艺术博物馆；Bequest of George C. Stone, 1935；馆藏号 36.25.842a–c
+  - 版权：CC0 / Public Domain
+- 藏式长剑 Ral gri（十七至十九世纪）（type_reference）
+  - 图像：`images/gallery-works/g035-sword.webp`
+  - 出处：https://www.metmuseum.org/art/collection/search/27782
+  - 署名：大都会艺术博物馆；Bequest of George C. Stone, 1935；馆藏号 36.25.1464
+  - 版权：CC0 / Public Domain
+
+## P036
+
+- 南京金箔装饰工艺品（craft_example）
+  - 图像：`images/p036-ph180.jpg`
+  - 出处：https://m2.nbs.cn/article/905587.html
+  - 署名：南京广播电视台
+  - 版权：原站版权 · 未标注开放许可
+- 南京金箔《旺市神牛》（craft_example）
+  - 图像：`images/gallery-library/V-P036-NJ-5.webp`
+  - 出处：https://www.ihchina.cn/project_details/17249
+  - 署名：韩斌、陈默（撰稿/摄影）；中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方公开展示，未标注开放许可
+- 南京金箔《运势如虹》（craft_example）
+  - 图像：`images/gallery-library/V-P036-NJ-6.webp`
+  - 出处：https://www.ihchina.cn/project_details/17249
+  - 署名：韩斌、陈默（撰稿/摄影）；中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方公开展示，未标注开放许可
+- 南京金箔弥勒像（描述性名称）（craft_example）
+  - 图像：`images/gallery-library/V-P036-NJ-7.webp`
+  - 出处：https://www.ihchina.cn/project_details/17249
+  - 署名：韩斌、陈默（撰稿/摄影）；中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方公开展示，未标注开放许可
+
+## P037
+
+- 扬州螺钿漆器（craft_example）
+  - 图像：`images/p037-yangzhou-lacquer.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Yangzhou_lacquer.JPG
+  - 署名：Gisling
+  - 版权：CC BY-SA 3.0
+- 纯雕漆《清溪山居图》笔海（craft_example）
+  - 图像：`images/gallery-library/yz-official-01.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 点螺《四大名楼》地屏（craft_example）
+  - 图像：`images/gallery-library/yz-official-02.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 点螺楠木雕《峡趣》漆砂砚（craft_example）
+  - 图像：`images/gallery-library/yz-official-03.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 雕漆《溪山叠翠》台屏（craft_example）
+  - 图像：`images/gallery-library/yz-official-04.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 红雕漆《秋山无尽》笔海（craft_example）
+  - 图像：`images/gallery-library/yz-official-05.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 点螺《临溪幽赏圆》地屏（craft_example）
+  - 图像：`images/gallery-library/yz-official-06.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 雕漆《湖山叠翠》地屏（craft_example）
+  - 图像：`images/gallery-library/yz-official-07.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 雕漆《锦绣万年春》花瓶（craft_example）
+  - 图像：`images/gallery-library/yz-official-08.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 雕漆《东山对弈图》摆件（craft_example）
+  - 图像：`images/gallery-library/yz-official-09.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 雕漆《江山入画图》三折屏（craft_example）
+  - 图像：`images/gallery-library/yz-official-10.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 雕漆嵌玉《和平颂·喜鹊登梅》大挂屏（craft_example）
+  - 图像：`images/gallery-library/yz-official-11.webp`
+  - 出处：https://www.sznews.com/news/content/2019-12/16/content_22707567.htm
+  - 署名：扬州漆器厂／文博会；深圳新闻网
+  - 版权：原权利人保留版权；未标注开放许可
+- 汉代漆虎子（type_reference）
+  - 图像：`images/p037-ph165.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Han_Guangling_Tomb_Museum_-_huzi_-_P1120947.JPG
+  - 署名：User:Vmenkov
+  - 版权：CC BY-SA 3.0
+- 黑漆嵌螺钿仕女图屏风局部（同类参照）（type_reference）
+  - 图像：`images/gallery-works/g037-inlay-screen.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%BA%B7%E7%86%99_%E9%BB%91%E6%BC%86%E5%B5%8C%E8%9E%BA%E9%88%BF%E4%BB%95%E5%A5%B3%E5%9C%96%E5%B1%8F%E9%A2%A8-Women_in_a_Palace_MET_DP141222.jpg
+  - 署名：大都会艺术博物馆，2001.76a–l
+  - 版权：CC0
+
+## P038
+
+- 福州漆艺关羽像（craft_example）
+  - 图像：`images/p038-ph166.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Fuzhou_Lacquer_Art,_Guan_Yu,_Republic_of_China_(33530165851).jpg
+  - 署名：Gary Todd from Xinzheng, China
+  - 版权：CC0
+- 沈绍安寿星立像与沈正镐竹根脱胎漆瓶（craft_example）
+  - 图像：`images/gallery-library/V-P038-IH-51.webp`
+  - 出处：https://www.ihchina.cn/news2_details/21428.html
+  - 署名：沈绍安、沈正镐；福建博物院藏
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+- 十九世纪中国漆器花形瓶（type_reference）
+  - 图像：`images/p038-fuzhou-lacquer.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:MET_45_85_1_O1.jpeg
+  - 署名：大都会艺术博物馆
+  - 版权：CC0
+- 黑漆嵌螺钿屏风局部（漆艺参照）（type_reference）
+  - 图像：`images/gallery-works/g037-inlay-screen.webp`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%BA%B7%E7%86%99_%E9%BB%91%E6%BC%86%E5%B5%8C%E8%9E%BA%E9%88%BF%E4%BB%95%E5%A5%B3%E5%9C%96%E5%B1%8F%E9%A2%A8-Women_in_a_Palace_MET_DP141222.jpg
+  - 署名：大都会艺术博物馆，2001.76a–l
+  - 版权：CC0
+- 陈思碧《祝寿大盘》（脱胎漆器参照）（type_reference）
+  - 图像：`images/gallery-library/V-P038-IH-52.webp`
+  - 出处：https://www.ihchina.cn/project_details/10224.html
+  - 署名：陈思碧；中国工艺美术馆/中国非物质文化遗产网
+  - 版权：原权利人保留版权；官方展览图录公开展示，未标注开放许可
+
+## P039
+
+- 明代北京雕漆桌（craft_example）
+  - 图像：`images/p039-ph169.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Chinese_lacquerware_table.jpg
+  - 署名：The original uploader was VAwebteam at English Wikipedia.
+  - 版权：CC BY-SA 3.0
+- 郭鸣等《剔红鼎盛中华》（craft_example）
+  - 图像：`images/gallery-library/V-P039-ADD-1.webp`
+  - 出处：https://www.ihchina.cn/project_details/10188.html
+  - 署名：郭鸣、殷秀云、苏启明、宋秀珍等（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+- 清乾隆《剔红龙纹圆盒》（craft_example）
+  - 图像：`images/gallery-library/V-P039-ADD-2.webp`
+  - 出处：https://www.ihchina.cn/project_details/10188.html
+  - 署名：作者未详；中国非物质文化遗产网摄影杜丽丽（作品）；中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方图录公开展示，未标注开放许可
+- 明代剔红牡丹纹盒（type_reference）
+  - 图像：`images/p039-carved-lacquer.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E6%B0%B8%E6%A8%82_%E5%89%94%E7%B4%85%E7%89%A1%E4%B8%B9%E7%B4%8B%E7%9B%92-Box_with_peonies_MET_DP255461.jpg
+  - 署名：大都会艺术博物馆
+  - 版权：CC0
+- 明代剔彩螳螂菊花纹盒（type_reference）
+  - 图像：`images/p039-ph167.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%B8%AD%E6%9C%9F_%E5%89%94%E5%BD%A9%E8%9E%B3%E8%9E%82%E7%B4%8B%E6%BC%86%E7%9B%92-Box_with_Chrysanthemum_and_Praying_Mantis_MET_DP256071.jpg
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：CC0
+- 明代剔红荔枝纹盒（type_reference）
+  - 图像：`images/p039-ph168.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%B8%AD%E6%9C%9F_%E5%89%94%E7%B4%85%E8%8D%94%E6%9E%9D%E7%B4%8B%E6%BC%86%E7%9B%92-Box_with_lychees_MET_DP256038.jpg
+  - 署名：原页未标注作者／Wikimedia Commons
+  - 版权：CC0
+
+## P040
+
+- 平遥推光漆器屏风（craft_example）
+  - 图像：`images/p040-ph170.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:Piingyao_lacquer_screen.JPG
+  - 署名：Gisling
+  - 版权：CC BY-SA 3.0
+- 薛生金《明宫乐韵动长安》漆器屏风（craft_example）
+  - 图像：`images/gallery-library/V-P040-PEOPLE-0.webp`
+  - 出处：https://www.peopleapp.com/column/30039361589-500004350782
+  - 署名：薛生金（作品）；人民日报郑洋洋专题资料图
+  - 版权：原权利人保留版权；人民日报公开报道，未标注开放许可
+- 薛生金《仕女图》漆盒（craft_example）
+  - 图像：`images/gallery-library/V-P040-PEOPLE-1.webp`
+  - 出处：https://www.peopleapp.com/column/30039361589-500004350782
+  - 署名：薛生金（作品）；人民日报郑洋洋专题资料图
+  - 版权：原权利人保留版权；人民日报公开报道，未标注开放许可
+- 薛生金《满园芳菲》（craft_example）
+  - 图像：`images/gallery-library/V-P040-PEOPLE-2.webp`
+  - 出处：https://www.peopleapp.com/column/30039361589-500004350782
+  - 署名：薛生金（作品）；人民日报郑洋洋专题资料图
+  - 版权：原权利人保留版权；人民日报公开报道，未标注开放许可
+- 薛晓东《洛神赋》屏风（craft_example）
+  - 图像：`images/gallery-library/V-P040-PEOPLE-3.webp`
+  - 出处：https://www.peopleapp.com/column/30039361589-500004350782
+  - 署名：薛晓东（作品）；人民日报郑洋洋专题资料图
+  - 版权：原权利人保留版权；人民日报公开报道，未标注开放许可
+- 薛晓东《羽》（craft_example）
+  - 图像：`images/gallery-library/V-P040-PEOPLE-4.webp`
+  - 出处：https://www.peopleapp.com/column/30039361589-500004350782
+  - 署名：薛晓东（作品）；人民日报郑洋洋专题资料图
+  - 版权：原权利人保留版权；人民日报公开报道，未标注开放许可
+- 平遥漆器文创《甜甜圈》系列（craft_example）
+  - 图像：`images/gallery-library/V-P040-PEOPLE-5.webp`
+  - 出处：https://www.peopleapp.com/column/30039361589-500004350782
+  - 署名：胡晓明（设计）（作品）；人民日报郑洋洋专题资料图
+  - 版权：原权利人保留版权；人民日报公开报道，未标注开放许可
+- 清康熙五扇彩绘描金漆屏（同类参照）（type_reference）
+  - 图像：`images/gallery-works/g040-screen.webp`
+  - 出处：https://www.metmuseum.org/art/collection/search/64085
+  - 署名：大都会艺术博物馆；Gift of Mr. and Mrs. Scott Scammell, 1970；馆藏号 1970.103a–e
+  - 版权：CC0 / Public Domain
+- 馮朗公《宮苑圖》十二扇漆屏（同类参照）（type_reference）
+  - 图像：`images/gallery-works/g040-palace.webp`
+  - 出处：https://www.metmuseum.org/art/collection/search/61665
+  - 署名：大都会艺术博物馆；Gift of J. Pierpont Morgan, 1909；馆藏号 09.6a–l
+  - 版权：CC0 / Public Domain
+
+## P041
+
+- 成都漆艺现场展品之一（craft_example）
+  - 图像：`images/p041-ph178.jpg`
+  - 出处：https://www.ihchina.cn/news_details/19955.html
+  - 署名：四川非遗／中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 成都漆艺现场展品之二（craft_example）
+  - 图像：`images/p041-ph179.jpg`
+  - 出处：https://www.ihchina.cn/news_details/19955.html
+  - 署名：四川非遗／中国非遗数字博物馆
+  - 版权：原站版权 · 未标注开放许可
+- 尹利萍成都漆艺作品（craft_example）
+  - 图像：`images/gallery-library/V-P041-YIN-4.webp`
+  - 出处：https://www.ihchina.cn/project_details/21412/
+  - 署名：尹利萍（作品）；四川非遗微信公众号/中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方公开展示，未标注开放许可
+- 尹利萍《秋语》《知音》文房用具（craft_example）
+  - 图像：`images/gallery-library/V-P041-YIN-5.webp`
+  - 出处：https://www.ihchina.cn/project_details/21412/
+  - 署名：尹利萍（作品）；四川非遗微信公众号/中国非物质文化遗产网（图源）
+  - 版权：原权利人保留版权；官方公开展示，未标注开放许可
+- 古蜀船棺墓出土漆床（category_reference）
+  - 图像：`images/p041-ph171.png`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E5%8F%A4%E8%9C%80%E8%88%B9%E6%A3%BA%E5%90%88%E8%91%AC%E5%A2%93%E5%87%BA%E5%9C%9F%E6%BC%86%E5%BA%8A.png
+  - 署名：Remixia
+  - 版权：CC0
+- 成都老官山汉墓出土漆陶罐（category_reference）
+  - 图像：`images/p041-ph172.jpg`
+  - 出处：https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E8%80%81%E5%AE%98%E5%B1%B1%E5%A2%93%E5%9C%B0%E5%87%BA%E5%9C%9F-%E6%BC%86%E9%99%B6%E7%BD%90-%E8%A5%BF%E6%B1%89-%E6%88%90%E9%83%BD%E8%80%83%E5%8F%A4%E4%B8%AD%E5%BF%83_2024-10-17.jpg
+  - 署名：Kcx36
+  - 版权：CC BY-SA 4.0
+

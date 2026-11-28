@@ -1,0 +1,18 @@
+{
+  "version": "2026-10-09-material-object-color-network",
+  "method": "材料常见色为面向展览设计的工艺色归纳；作品观察色由本站对来源图像进行像素聚类后生成。二者都不是实物科学测色，不能替代文物保护或材料分析报告。",
+  "materialPalettes": [
+    {"materialId":"M01","colors":[{"name":"丝本白","hex":"#E8DFCB","kind":"material"},{"name":"胭脂","hex":"#A94B4C","kind":"process"},{"name":"靛青","hex":"#355C80","kind":"process"},{"name":"石青","hex":"#4C7282","kind":"process"},{"name":"金线","hex":"#C9A65A","kind":"process"}]},
+    {"materialId":"M02","colors":[{"name":"棉本白","hex":"#EEE7D6","kind":"material"},{"name":"靛蓝","hex":"#2F5579","kind":"process"},{"name":"蜡防白","hex":"#D9D2BE","kind":"process"},{"name":"茜红","hex":"#A9524A","kind":"process"},{"name":"乌黑","hex":"#343735","kind":"process"}]},
+    {"materialId":"M03","colors":[{"name":"麻本色","hex":"#B7AA8C","kind":"material"},{"name":"原麻褐","hex":"#947B59","kind":"material"},{"name":"靛灰","hex":"#657985","kind":"process"},{"name":"茶褐","hex":"#725848","kind":"process"}]},
+    {"materialId":"M04","colors":[{"name":"竹青","hex":"#6F9274","kind":"material"},{"name":"竹黄","hex":"#C6AD6C","kind":"material"},{"name":"炭化褐","hex":"#6F4B36","kind":"process"},{"name":"朱染","hex":"#A95342","kind":"process"}]},
+    {"materialId":"M05","colors":[{"name":"木胎黄","hex":"#B88A57","kind":"material"},{"name":"紫檀褐","hex":"#593B32","kind":"material"},{"name":"乌木黑","hex":"#292A27","kind":"material"},{"name":"朱饰","hex":"#9E4036","kind":"process"},{"name":"金漆","hex":"#C5A158","kind":"process"}]},
+    {"materialId":"M06","colors":[{"name":"宣纸白","hex":"#E8E0CC","kind":"material"},{"name":"竹纸黄","hex":"#CBB985","kind":"material"},{"name":"墨黑","hex":"#2C302E","kind":"process"},{"name":"朱砂","hex":"#A64035","kind":"process"},{"name":"花青","hex":"#496A78","kind":"process"}]},
+    {"materialId":"M07","colors":[{"name":"胎土褐","hex":"#9A7654","kind":"material"},{"name":"甜白","hex":"#E9E7DC","kind":"process"},{"name":"粉青","hex":"#9CAFA0","kind":"process"},{"name":"梅子青","hex":"#718F7C","kind":"process"},{"name":"钴蓝","hex":"#315A87","kind":"process"},{"name":"釉里红","hex":"#9D4C45","kind":"process"}]},
+    {"materialId":"M08","colors":[{"name":"白玉","hex":"#E4E1D4","kind":"material"},{"name":"青玉","hex":"#899C88","kind":"material"},{"name":"碧玉","hex":"#547363","kind":"material"},{"name":"寿山黄","hex":"#C59B58","kind":"material"},{"name":"鸡血红","hex":"#94433E","kind":"material"},{"name":"墨玉","hex":"#343C39","kind":"material"}]},
+    {"materialId":"M09","colors":[{"name":"金","hex":"#C5A052","kind":"material"},{"name":"银","hex":"#B7BEC0","kind":"material"},{"name":"铜红","hex":"#9A5B45","kind":"material"},{"name":"青铜绿","hex":"#628276","kind":"process"},{"name":"铁黑","hex":"#3D4140","kind":"material"}]},
+    {"materialId":"M10","colors":[{"name":"漆黑","hex":"#282625","kind":"process"},{"name":"朱漆","hex":"#A64035","kind":"process"},{"name":"栗漆","hex":"#68453A","kind":"process"},{"name":"金箔","hex":"#C8A55C","kind":"process"},{"name":"螺钿白","hex":"#D9D4C4","kind":"process"}]},
+    {"materialId":"M11","colors":[{"name":"景泰蓝","hex":"#3C8398","kind":"process"},{"name":"松石绿","hex":"#5A947C","kind":"process"},{"name":"宝石红","hex":"#A54A45","kind":"process"},{"name":"珐琅黄","hex":"#D2A84F","kind":"process"},{"name":"白釉","hex":"#E3E1D6","kind":"process"}]},
+    {"materialId":"M12","colors":[{"name":"靛蓝","hex":"#365A78","kind":"process"},{"name":"茜红","hex":"#A44E49","kind":"process"},{"name":"栀黄","hex":"#D1A848","kind":"process"},{"name":"苏木紫","hex":"#81546B","kind":"process"},{"name":"茶褐","hex":"#725546","kind":"process"}]}
+  ]
+}

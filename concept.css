@@ -1,0 +1,166 @@
+:root {
+  color-scheme: light;
+  --silk: #e8dfc9;
+  --silk-deep: #d8c9a9;
+  --ink: #252a25;
+  --ink-soft: #5f6257;
+  --indigo: #334d59;
+  --cinnabar: #a34835;
+  --gold: #ae874b;
+  --jade: #60796e;
+  --rule: rgba(53, 55, 45, 0.18);
+  --rule-strong: rgba(53, 55, 45, 0.34);
+  font-family: "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
+}
+
+* { box-sizing: border-box; }
+
+html { min-width: 320px; background: #cbbd9f; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(84, 66, 38, 0.10) 1px, transparent 1px) 0 0 / 72px 72px,
+    linear-gradient(rgba(84, 66, 38, 0.08) 1px, transparent 1px) 0 0 / 72px 72px,
+    #d6c9ad;
+}
+
+button, a { font: inherit; }
+
+.concept-shell {
+  width: min(1800px, calc(100% - 36px));
+  margin: 18px auto;
+  padding: 24px 30px 20px;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(255,255,255,.32), transparent 28%),
+    radial-gradient(circle at 83% 82%, rgba(106,77,37,.07), transparent 31%),
+    repeating-linear-gradient(0deg, rgba(71,60,40,.018), rgba(71,60,40,.018) 1px, transparent 1px, transparent 5px),
+    var(--silk);
+  box-shadow: 0 22px 80px rgba(55, 42, 21, 0.22);
+}
+
+.masthead {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 34px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.title-lockup { display: flex; align-items: center; gap: 14px; }
+.seal {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  color: #f1dfc5;
+  background: var(--cinnabar);
+  box-shadow: inset 0 0 0 4px rgba(255,255,255,.13);
+  font: 400 25px/1 "STKaiti", "KaiTi", serif;
+}
+.title-lockup p, .intro p, .edition { margin: 0; }
+.title-lockup p { color: var(--ink-soft); font-size: 12px; letter-spacing: .18em; }
+.title-lockup h1 { margin: 3px 0 0; font: 500 31px/1.1 "STKaiti", "KaiTi", serif; letter-spacing: .12em; }
+.intro { text-align: right; }
+.intro p:first-child { font-size: 14px; letter-spacing: .14em; }
+.intro p:last-child { margin-top: 6px; color: var(--ink-soft); font-size: 12px; }
+.edition { padding-left: 23px; border-left: 1px solid var(--rule-strong); color: var(--ink-soft); font-size: 12px; line-height: 1.55; }
+.edition span { color: var(--gold); letter-spacing: .12em; }
+
+.filter-prototype {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 54px;
+  border-bottom: 1px solid var(--rule);
+}
+.filter-caption { margin-right: 8px; color: var(--ink-soft); font-size: 12px; letter-spacing: .14em; }
+.filter-chip {
+  min-width: 58px;
+  padding: 6px 13px;
+  color: var(--ink-soft);
+  border: 1px solid var(--rule-strong);
+  border-radius: 0;
+  background: rgba(255,255,255,.14);
+  opacity: 1;
+}
+.filter-chip.active { color: #f3e9d5; border-color: var(--cinnabar); background: var(--cinnabar); }
+.filter-note { margin-left: auto; color: #777466; font-size: 12px; }
+
+.atlas-frame {
+  position: relative;
+  margin: 18px 0 0;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+#atlas { display: block; width: 100%; height: auto; min-height: 590px; }
+
+.corner { position: absolute; z-index: 2; width: 36px; height: 36px; pointer-events: none; }
+.corner::before, .corner::after { content: ""; position: absolute; background: var(--cinnabar); }
+.corner::before { width: 36px; height: 1px; }
+.corner::after { width: 1px; height: 36px; }
+.corner-top-left { top: 9px; left: 9px; }
+.corner-top-right { top: 9px; right: 9px; transform: scaleX(-1); }
+
+figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 11px 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  border-top: 1px solid var(--rule);
+}
+figcaption span::before { content: "·"; margin-right: 7px; color: var(--cinnabar); }
+
+.concept-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 15px;
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+.concept-footer p { margin: 0; }
+.concept-footer a { color: var(--cinnabar); text-underline-offset: 4px; }
+
+/* SVG typography and marks */
+#atlas .section-name { fill: var(--cinnabar); font: 500 22px "STKaiti", "KaiTi", serif; }
+#atlas .section-sub { fill: var(--ink-soft); font: 11px "Noto Serif SC", "SimSun", serif; letter-spacing: .08em; }
+#atlas .period-label { fill: var(--ink); font: 13px "Noto Serif SC", "SimSun", serif; }
+#atlas .period-range { fill: var(--ink-soft); font: 9px "Georgia", "SimSun", serif; }
+#atlas .axis-note { fill: var(--ink-soft); font: 10px "Noto Serif SC", "SimSun", serif; }
+#atlas .material-label { fill: var(--ink); font: 13px "Noto Serif SC", "SimSun", serif; }
+#atlas .material-meta { fill: var(--ink-soft); font: 9px "Noto Serif SC", "SimSun", serif; }
+#atlas .node-label { fill: var(--ink); font: 10px "Noto Serif SC", "SimSun", serif; }
+#atlas .band-label { fill: var(--ink); font: 12px "Noto Serif SC", "SimSun", serif; }
+#atlas .band-count { fill: var(--ink-soft); font: 9px "Georgia", serif; }
+#atlas .grid-line { stroke: rgba(53,55,45,.11); stroke-width: 1; }
+#atlas .period-band { fill: rgba(255,255,255,.12); }
+#atlas .period-band.alt { fill: rgba(51,77,89,.032); }
+#atlas .ridge-fill { fill: rgba(51,77,89,.19); }
+#atlas .ridge-line { fill: none; stroke: var(--indigo); stroke-width: 1.4; }
+#atlas .layer-rule { stroke: rgba(53,55,45,.24); stroke-width: 1; }
+#atlas .region-stem { stroke: rgba(96,121,110,.28); stroke-width: 1; stroke-dasharray: 2 4; }
+#atlas .material-river { fill: none; stroke-linecap: round; opacity: .52; }
+#atlas .secondary-link { fill: none; stroke: rgba(79,75,61,.18); stroke-width: 1; stroke-dasharray: 2 4; }
+#atlas .craft-link { fill: none; stroke: rgba(51,77,89,.16); stroke-width: 1; }
+#atlas .use-link { fill: none; stroke: rgba(163,72,53,.20); }
+#atlas .project-node { stroke: rgba(49,43,31,.55); stroke-width: 1; }
+#atlas .key-node { stroke: var(--cinnabar); stroke-width: 2; }
+#atlas .leader { stroke: rgba(41,42,35,.46); stroke-width: 1; }
+
+@media (max-width: 900px) {
+  .concept-shell { width: calc(100% - 16px); margin: 8px auto; padding: 17px 15px; }
+  .masthead { grid-template-columns: 1fr auto; gap: 16px; }
+  .intro { display: none; }
+  .filter-prototype { overflow-x: auto; }
+  .filter-note { display: none; }
+  #atlas { min-width: 920px; }
+  .atlas-frame { overflow-x: auto; }
+  .concept-footer { flex-direction: column; }
+}

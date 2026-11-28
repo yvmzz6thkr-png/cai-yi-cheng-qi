@@ -1,0 +1,24 @@
+/* Restored horizontal exhibition composition. */
+.work-flicker{inset:0;background:#d8cbb0}
+.work-flicker figure{filter:sepia(.25) saturate(.73) contrast(.93) brightness(1.06)}
+.work-flicker::after{background:linear-gradient(90deg,rgba(213,199,163,.25),transparent 35% 70%,rgba(53,49,31,.15));mix-blend-mode:multiply}
+.paper-grain{background:url('paper-fibers.svg');background-size:640px 320px;opacity:.2}
+.entry-stage{padding:94px 0 76px;perspective:none}
+.narrative-band{width:min(1180px,92vw);min-height:414px;padding:54px 64px;grid-template-columns:minmax(0,1fr) 270px;gap:48px;background:rgba(34,37,29,.82);border-top:1px solid rgba(243,230,195,.3);border-bottom:1px solid rgba(243,230,195,.3);box-shadow:0 24px 70px rgba(32,29,17,.25);backdrop-filter:blur(2px)}
+.title-cluster p{font-size:13px;color:#d0b77c;letter-spacing:.45em}
+.title-cluster h1{font-size:clamp(66px,7.6vw,110px);white-space:nowrap;letter-spacing:.12em;text-indent:0;font-weight:500;line-height:1.2}
+.title-cluster h2{font:9px Georgia,serif;letter-spacing:.37em;margin-top:15px}
+.work-caption{display:flex;align-items:center;gap:13px;margin-top:29px;color:#c6bea4;font:11px var(--serif);letter-spacing:.09em}
+.work-caption span{padding:4px 7px;border:1px solid #8b805c;color:#ddc997}.work-caption b{font-weight:400}
+.entry-nav{border-left-color:rgba(221,203,158,.35);padding-left:29px;gap:3px}
+.entry-nav a{grid-template-columns:1fr;gap:7px;padding:17px 12px;color:#eee4cc}
+.entry-nav a small{font:8px Georgia,serif;color:#bba77e;letter-spacing:.16em}
+.entry-nav a b{display:flex;justify-content:space-between;font:28px var(--serif);letter-spacing:.15em}
+.entry-nav a b i{color:#bbaa7b;font:19px Georgia,serif}.entry-nav a span{font:10px var(--serif);letter-spacing:.13em;color:#b8b6a1}
+.entry-nav a::before{left:-30px}.entry-nav a:hover::before{width:28px}
+.entry-header{height:84px}.entry-footer{position:fixed!important;height:45px!important}
+.slide-controls{position:absolute;right:4vw;bottom:66px;display:flex;align-items:center;background:rgba(236,226,202,.88);border:1px solid rgba(118,98,60,.4);padding:2px}
+.slide-controls button{border:0;background:transparent;padding:8px 12px;color:#655637;font:11px var(--serif);cursor:pointer}.slide-controls button:hover,.slide-controls button:focus-visible{background:rgba(86,105,75,.16);outline:1px solid #7f6a45}
+@media(max-width:1050px) and (min-width:701px){.narrative-band{padding:42px 34px;grid-template-columns:minmax(0,1fr) 220px;gap:25px}.title-cluster h1{font-size:70px}.title-cluster h2{letter-spacing:.18em}}
+@media(max-width:700px){.entry-header{height:70px}.entry-stage{padding:90px 0 94px}.narrative-band{min-height:430px;padding:36px 22px;display:block;width:92vw}.title-cluster h1{font-size:clamp(47px,11vw,68px);letter-spacing:.09em;text-indent:0}.title-cluster p{font-size:11px;letter-spacing:.3em}.title-cluster h2{font-size:8px;letter-spacing:.19em}.work-caption{justify-content:center;gap:8px;font-size:10px;margin-top:25px}.entry-nav{padding-left:0;margin-top:33px;padding-top:14px;border-left:0;display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.entry-nav a{padding:12px 4px}.entry-nav a b{font-size:23px}.entry-nav a b i{display:none}.entry-nav a small{font-size:7px;letter-spacing:0}.entry-nav a span{font-size:8px;letter-spacing:0}.slide-controls{bottom:61px;right:4vw}.entry-footer{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.work-flicker figure:not(:first-child){display:block}.work-flicker figure{transition:none}}
